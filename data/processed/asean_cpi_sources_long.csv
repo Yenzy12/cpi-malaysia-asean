@@ -1,0 +1,1061 @@
+country,iso3,year,cpi_score,source,source_score,source_short,deviation_from_cpi
+Brunei,BRN,2012,55,PRS International Country Risk Guide,41.000,PRS ICRG,-14.000
+Brunei,BRN,2012,55,Global Insights Country Risk Ratings,52.000,S&P Global Insight,-3.000
+Brunei,BRN,2012,55,World Economic Forum EOS,72.000,WEF Executive Opinion Survey,17.000
+Brunei,BRN,2013,60,PRS International Country Risk Guide,41.000,PRS ICRG,-19.000
+Brunei,BRN,2013,60,Global Insights Country Risk Ratings,63.000,S&P Global Insight,3.000
+Brunei,BRN,2013,60,World Economic Forum EOS,76.000,WEF Executive Opinion Survey,16.000
+Brunei,BRN,2016,58,PRS International Country Risk Guide,41.000,PRS ICRG,-17.000
+Brunei,BRN,2016,58,Global Insights Country Risk Ratings,71.000,S&P Global Insight,13.000
+Brunei,BRN,2016,58,World Economic Forum EOS,61.000,WEF Executive Opinion Survey,3.000
+Brunei,BRN,2017,62,PRS International Country Risk Guide,44.000,PRS ICRG,-18.000
+Brunei,BRN,2017,62,Global Insights Country Risk Ratings,71.000,S&P Global Insight,9.000
+Brunei,BRN,2017,62,World Economic Forum EOS,69.000,WEF Executive Opinion Survey,7.000
+Brunei,BRN,2018,63,PRS International Country Risk Guide,50.000,PRS ICRG,-13.000
+Brunei,BRN,2018,63,Global Insights Country Risk Ratings,71.000,S&P Global Insight,8.000
+Brunei,BRN,2018,63,World Economic Forum EOS,68.000,WEF Executive Opinion Survey,5.000
+Brunei,BRN,2019,60,PRS International Country Risk Guide,50.000,PRS ICRG,-10.000
+Brunei,BRN,2019,60,Global Insights Country Risk Ratings,71.000,S&P Global Insight,11.000
+Brunei,BRN,2019,60,World Economic Forum EOS,60.000,WEF Executive Opinion Survey,0.000
+Brunei,BRN,2020,60,PRS International Country Risk Guide,50.000,PRS ICRG,-10.000
+Brunei,BRN,2020,60,Global Insights Country Risk Ratings,71.000,S&P Global Insight,11.000
+Brunei,BRN,2020,60,World Economic Forum EOS,60.000,WEF Executive Opinion Survey,0.000
+Brunei,BRN,2025,63,PRS International Country Risk Guide,50.914,PRS ICRG,-12.086
+Brunei,BRN,2025,63,Global Insights Country Risk Ratings,71.926,S&P Global Insight,8.926
+Brunei,BRN,2025,63,World Economic Forum EOS,64.757,WEF Executive Opinion Survey,1.757
+Cambodia,KHM,2012,22,Bertelsmann Foundation Transformation Index,15.000,Bertelsmann BTI,-7.000
+Cambodia,KHM,2012,22,Economist Intelligence Unit Country Ratings,21.000,EIU Country Ratings,-1.000
+Cambodia,KHM,2012,22,PERC Asia Risk Guide,25.000,PERC Asia Risk Guide,3.000
+Cambodia,KHM,2012,22,Global Insights Country Risk Ratings,22.000,S&P Global Insight,0.000
+Cambodia,KHM,2012,22,World Economic Forum EOS,37.000,WEF Executive Opinion Survey,15.000
+Cambodia,KHM,2012,22,World Justice Project Rule of Law Index,23.000,WJP Rule of Law Index,1.000
+Cambodia,KHM,2012,22,World Bank CPIA,12.000,World Bank CPIA,-10.000
+Cambodia,KHM,2013,20,Bertelsmann Foundation Transformation Index,15.000,Bertelsmann BTI,-5.000
+Cambodia,KHM,2013,20,Economist Intelligence Unit Country Ratings,21.000,EIU Country Ratings,1.000
+Cambodia,KHM,2013,20,PERC Asia Risk Guide,30.000,PERC Asia Risk Guide,10.000
+Cambodia,KHM,2013,20,Global Insights Country Risk Ratings,11.000,S&P Global Insight,-9.000
+Cambodia,KHM,2013,20,World Economic Forum EOS,29.000,WEF Executive Opinion Survey,9.000
+Cambodia,KHM,2013,20,World Justice Project Rule of Law Index,23.000,WJP Rule of Law Index,3.000
+Cambodia,KHM,2013,20,World Bank CPIA,12.000,World Bank CPIA,-8.000
+Cambodia,KHM,2014,21,Bertelsmann Foundation Transformation Index,15.000,Bertelsmann BTI,-6.000
+Cambodia,KHM,2014,21,Economist Intelligence Unit Country Ratings,21.000,EIU Country Ratings,0.000
+Cambodia,KHM,2014,21,PERC Asia Risk Guide,26.000,PERC Asia Risk Guide,5.000
+Cambodia,KHM,2014,21,Global Insights Country Risk Ratings,22.000,S&P Global Insight,1.000
+Cambodia,KHM,2014,21,World Economic Forum EOS,27.000,WEF Executive Opinion Survey,6.000
+Cambodia,KHM,2014,21,World Justice Project Rule of Law Index,25.000,WJP Rule of Law Index,4.000
+Cambodia,KHM,2014,21,World Bank CPIA,12.000,World Bank CPIA,-9.000
+Cambodia,KHM,2015,21,Bertelsmann Foundation Transformation Index,15.000,Bertelsmann BTI,-6.000
+Cambodia,KHM,2015,21,Economist Intelligence Unit Country Ratings,21.000,EIU Country Ratings,0.000
+Cambodia,KHM,2015,21,PERC Asia Risk Guide,35.000,PERC Asia Risk Guide,14.000
+Cambodia,KHM,2015,21,Global Insights Country Risk Ratings,22.000,S&P Global Insight,1.000
+Cambodia,KHM,2015,21,World Economic Forum EOS,35.000,WEF Executive Opinion Survey,14.000
+Cambodia,KHM,2015,21,World Justice Project Rule of Law Index,10.000,WJP Rule of Law Index,-11.000
+Cambodia,KHM,2015,21,World Bank CPIA,12.000,World Bank CPIA,-9.000
+Cambodia,KHM,2016,21,Bertelsmann Foundation Transformation Index,16.000,Bertelsmann BTI,-5.000
+Cambodia,KHM,2016,21,Economist Intelligence Unit Country Ratings,19.000,EIU Country Ratings,-2.000
+Cambodia,KHM,2016,21,PERC Asia Risk Guide,37.000,PERC Asia Risk Guide,16.000
+Cambodia,KHM,2016,21,Global Insights Country Risk Ratings,22.000,S&P Global Insight,1.000
+Cambodia,KHM,2016,21,Varieties of Democracy Project,17.000,V-Dem,-4.000
+Cambodia,KHM,2016,21,World Economic Forum EOS,28.000,WEF Executive Opinion Survey,7.000
+Cambodia,KHM,2016,21,World Justice Project Rule of Law Index,15.000,WJP Rule of Law Index,-6.000
+Cambodia,KHM,2016,21,World Bank CPIA,13.000,World Bank CPIA,-8.000
+Cambodia,KHM,2017,21,Bertelsmann Foundation Transformation Index,13.000,Bertelsmann BTI,-8.000
+Cambodia,KHM,2017,21,Economist Intelligence Unit Country Ratings,20.000,EIU Country Ratings,-1.000
+Cambodia,KHM,2017,21,PERC Asia Risk Guide,31.000,PERC Asia Risk Guide,10.000
+Cambodia,KHM,2017,21,Global Insights Country Risk Ratings,22.000,S&P Global Insight,1.000
+Cambodia,KHM,2017,21,Varieties of Democracy Project,19.000,V-Dem,-2.000
+Cambodia,KHM,2017,21,World Economic Forum EOS,31.000,WEF Executive Opinion Survey,10.000
+Cambodia,KHM,2017,21,World Justice Project Rule of Law Index,14.000,WJP Rule of Law Index,-7.000
+Cambodia,KHM,2017,21,World Bank CPIA,18.000,World Bank CPIA,-3.000
+Cambodia,KHM,2018,20,Bertelsmann Foundation Transformation Index,13.000,Bertelsmann BTI,-7.000
+Cambodia,KHM,2018,20,Economist Intelligence Unit Country Ratings,20.000,EIU Country Ratings,0.000
+Cambodia,KHM,2018,20,PERC Asia Risk Guide,27.000,PERC Asia Risk Guide,7.000
+Cambodia,KHM,2018,20,Global Insights Country Risk Ratings,22.000,S&P Global Insight,2.000
+Cambodia,KHM,2018,20,Varieties of Democracy Project,12.000,V-Dem,-8.000
+Cambodia,KHM,2018,20,World Economic Forum EOS,33.000,WEF Executive Opinion Survey,13.000
+Cambodia,KHM,2018,20,World Justice Project Rule of Law Index,14.000,WJP Rule of Law Index,-6.000
+Cambodia,KHM,2018,20,World Bank CPIA,18.000,World Bank CPIA,-2.000
+Cambodia,KHM,2019,20,Bertelsmann Foundation Transformation Index,13.000,Bertelsmann BTI,-7.000
+Cambodia,KHM,2019,20,Economist Intelligence Unit Country Ratings,20.000,EIU Country Ratings,0.000
+Cambodia,KHM,2019,20,PERC Asia Risk Guide,34.000,PERC Asia Risk Guide,14.000
+Cambodia,KHM,2019,20,Global Insights Country Risk Ratings,22.000,S&P Global Insight,2.000
+Cambodia,KHM,2019,20,Varieties of Democracy Project,14.000,V-Dem,-6.000
+Cambodia,KHM,2019,20,World Economic Forum EOS,35.000,WEF Executive Opinion Survey,15.000
+Cambodia,KHM,2019,20,World Justice Project Rule of Law Index,14.000,WJP Rule of Law Index,-6.000
+Cambodia,KHM,2019,20,World Bank CPIA,10.000,World Bank CPIA,-10.000
+Cambodia,KHM,2020,21,Bertelsmann Foundation Transformation Index,13.000,Bertelsmann BTI,-8.000
+Cambodia,KHM,2020,21,Economist Intelligence Unit Country Ratings,20.000,EIU Country Ratings,-1.000
+Cambodia,KHM,2020,21,PERC Asia Risk Guide,29.000,PERC Asia Risk Guide,8.000
+Cambodia,KHM,2020,21,Global Insights Country Risk Ratings,35.000,S&P Global Insight,14.000
+Cambodia,KHM,2020,21,Varieties of Democracy Project,15.000,V-Dem,-6.000
+Cambodia,KHM,2020,21,World Economic Forum EOS,35.000,WEF Executive Opinion Survey,14.000
+Cambodia,KHM,2020,21,World Justice Project Rule of Law Index,14.000,WJP Rule of Law Index,-7.000
+Cambodia,KHM,2020,21,World Bank CPIA,10.000,World Bank CPIA,-11.000
+Cambodia,KHM,2021,23,Bertelsmann Foundation Transformation Index,12.898,Bertelsmann BTI,-10.102
+Cambodia,KHM,2021,23,Economist Intelligence Unit Country Ratings,19.793,EIU Country Ratings,-3.207
+Cambodia,KHM,2021,23,PERC Asia Risk Guide,35.515,PERC Asia Risk Guide,12.515
+Cambodia,KHM,2021,23,Global Insights Country Risk Ratings,34.503,S&P Global Insight,11.503
+Cambodia,KHM,2021,23,Varieties of Democracy Project,14.508,V-Dem,-8.492
+Cambodia,KHM,2021,23,World Economic Forum EOS,41.698,WEF Executive Opinion Survey,18.698
+Cambodia,KHM,2021,23,World Justice Project Rule of Law Index,13.124,WJP Rule of Law Index,-9.876
+Cambodia,KHM,2021,23,World Bank CPIA,10.118,World Bank CPIA,-12.882
+Cambodia,KHM,2022,24,Bertelsmann Foundation Transformation Index,13.000,Bertelsmann BTI,-11.000
+Cambodia,KHM,2022,24,Economist Intelligence Unit Country Ratings,20.000,EIU Country Ratings,-4.000
+Cambodia,KHM,2022,24,PERC Asia Risk Guide,39.000,PERC Asia Risk Guide,15.000
+Cambodia,KHM,2022,24,Global Insights Country Risk Ratings,35.000,S&P Global Insight,11.000
+Cambodia,KHM,2022,24,Varieties of Democracy Project,14.000,V-Dem,-10.000
+Cambodia,KHM,2022,24,World Economic Forum EOS,41.000,WEF Executive Opinion Survey,17.000
+Cambodia,KHM,2022,24,World Justice Project Rule of Law Index,12.000,WJP Rule of Law Index,-12.000
+Cambodia,KHM,2022,24,World Bank CPIA,18.000,World Bank CPIA,-6.000
+Cambodia,KHM,2023,22,Bertelsmann Foundation Transformation Index,12.898,Bertelsmann BTI,-9.102
+Cambodia,KHM,2023,22,Economist Intelligence Unit Country Ratings,19.793,EIU Country Ratings,-2.207
+Cambodia,KHM,2023,22,PERC Asia Risk Guide,39.049,PERC Asia Risk Guide,17.049
+Cambodia,KHM,2023,22,Global Insights Country Risk Ratings,34.503,S&P Global Insight,12.503
+Cambodia,KHM,2023,22,Varieties of Democracy Project,13.785,V-Dem,-8.215
+Cambodia,KHM,2023,22,World Justice Project Rule of Law Index,12.226,WJP Rule of Law Index,-9.774
+Cambodia,KHM,2023,22,World Bank CPIA,18.449,World Bank CPIA,-3.551
+Cambodia,KHM,2024,21,Bertelsmann Foundation Transformation Index,12.745,Bertelsmann BTI,-8.255
+Cambodia,KHM,2024,21,Economist Intelligence Unit Country Ratings,18.412,EIU Country Ratings,-2.588
+Cambodia,KHM,2024,21,PERC Asia Risk Guide,40.198,PERC Asia Risk Guide,19.198
+Cambodia,KHM,2024,21,Global Insights Country Risk Ratings,32.268,S&P Global Insight,11.268
+Cambodia,KHM,2024,21,Varieties of Democracy Project,14.884,V-Dem,-6.116
+Cambodia,KHM,2024,21,World Justice Project Rule of Law Index,14.090,WJP Rule of Law Index,-6.910
+Cambodia,KHM,2024,21,World Bank CPIA,15.215,World Bank CPIA,-5.785
+Cambodia,KHM,2025,20,Bertelsmann Foundation Transformation Index,8.450,Bertelsmann BTI,-11.550
+Cambodia,KHM,2025,20,Economist Intelligence Unit Country Ratings,18.380,EIU Country Ratings,-1.620
+Cambodia,KHM,2025,20,PERC Asia Risk Guide,39.845,PERC Asia Risk Guide,19.845
+Cambodia,KHM,2025,20,Global Insights Country Risk Ratings,32.215,S&P Global Insight,12.215
+Cambodia,KHM,2025,20,Varieties of Democracy Project,13.516,V-Dem,-6.484
+Cambodia,KHM,2025,20,World Justice Project Rule of Law Index,14.065,WJP Rule of Law Index,-5.935
+Cambodia,KHM,2025,20,World Bank CPIA,15.216,World Bank CPIA,-4.784
+Indonesia,IDN,2012,32,Bertelsmann Foundation Transformation Index,32.000,Bertelsmann BTI,0.000
+Indonesia,IDN,2012,32,Economist Intelligence Unit Country Ratings,21.000,EIU Country Ratings,-11.000
+Indonesia,IDN,2012,32,IMD World Competitiveness Yearbook,36.000,IMD World Competitiveness,4.000
+Indonesia,IDN,2012,32,PERC Asia Risk Guide,25.000,PERC Asia Risk Guide,-7.000
+Indonesia,IDN,2012,32,PRS International Country Risk Guide,50.000,PRS ICRG,18.000
+Indonesia,IDN,2012,32,Global Insights Country Risk Ratings,32.000,S&P Global Insight,0.000
+Indonesia,IDN,2012,32,Transparency International Bribe Payers Survey,33.000,TI Bribe Payers Survey,1.000
+Indonesia,IDN,2012,32,World Economic Forum EOS,36.000,WEF Executive Opinion Survey,4.000
+Indonesia,IDN,2012,32,World Justice Project Rule of Law Index,23.000,WJP Rule of Law Index,-9.000
+Indonesia,IDN,2013,32,Bertelsmann Foundation Transformation Index,36.000,Bertelsmann BTI,4.000
+Indonesia,IDN,2013,32,Economist Intelligence Unit Country Ratings,21.000,EIU Country Ratings,-11.000
+Indonesia,IDN,2013,32,IMD World Competitiveness Yearbook,42.000,IMD World Competitiveness,10.000
+Indonesia,IDN,2013,32,PERC Asia Risk Guide,24.000,PERC Asia Risk Guide,-8.000
+Indonesia,IDN,2013,32,PRS International Country Risk Guide,50.000,PRS ICRG,18.000
+Indonesia,IDN,2013,32,Global Insights Country Risk Ratings,22.000,S&P Global Insight,-10.000
+Indonesia,IDN,2013,32,Transparency International Bribe Payers Survey,33.000,TI Bribe Payers Survey,1.000
+Indonesia,IDN,2013,32,World Economic Forum EOS,39.000,WEF Executive Opinion Survey,7.000
+Indonesia,IDN,2013,32,World Justice Project Rule of Law Index,23.000,WJP Rule of Law Index,-9.000
+Indonesia,IDN,2014,34,Bertelsmann Foundation Transformation Index,36.000,Bertelsmann BTI,2.000
+Indonesia,IDN,2014,34,Economist Intelligence Unit Country Ratings,21.000,EIU Country Ratings,-13.000
+Indonesia,IDN,2014,34,IMD World Competitiveness Yearbook,41.000,IMD World Competitiveness,7.000
+Indonesia,IDN,2014,34,PERC Asia Risk Guide,24.000,PERC Asia Risk Guide,-10.000
+Indonesia,IDN,2014,34,PRS International Country Risk Guide,50.000,PRS ICRG,16.000
+Indonesia,IDN,2014,34,Global Insights Country Risk Ratings,32.000,S&P Global Insight,-2.000
+Indonesia,IDN,2014,34,World Economic Forum EOS,43.000,WEF Executive Opinion Survey,9.000
+Indonesia,IDN,2014,34,World Justice Project Rule of Law Index,28.000,WJP Rule of Law Index,-6.000
+Indonesia,IDN,2015,36,Bertelsmann Foundation Transformation Index,36.000,Bertelsmann BTI,0.000
+Indonesia,IDN,2015,36,Economist Intelligence Unit Country Ratings,38.000,EIU Country Ratings,2.000
+Indonesia,IDN,2015,36,IMD World Competitiveness Yearbook,37.000,IMD World Competitiveness,1.000
+Indonesia,IDN,2015,36,PERC Asia Risk Guide,32.000,PERC Asia Risk Guide,-4.000
+Indonesia,IDN,2015,36,PRS International Country Risk Guide,50.000,PRS ICRG,14.000
+Indonesia,IDN,2015,36,Global Insights Country Risk Ratings,32.000,S&P Global Insight,-4.000
+Indonesia,IDN,2015,36,World Economic Forum EOS,43.000,WEF Executive Opinion Survey,7.000
+Indonesia,IDN,2015,36,World Justice Project Rule of Law Index,17.000,WJP Rule of Law Index,-19.000
+Indonesia,IDN,2016,37,Bertelsmann Foundation Transformation Index,36.000,Bertelsmann BTI,-1.000
+Indonesia,IDN,2016,37,Economist Intelligence Unit Country Ratings,37.000,EIU Country Ratings,0.000
+Indonesia,IDN,2016,37,IMD World Competitiveness Yearbook,39.000,IMD World Competitiveness,2.000
+Indonesia,IDN,2016,37,PERC Asia Risk Guide,35.000,PERC Asia Risk Guide,-2.000
+Indonesia,IDN,2016,37,PRS International Country Risk Guide,50.000,PRS ICRG,13.000
+Indonesia,IDN,2016,37,Global Insights Country Risk Ratings,34.000,S&P Global Insight,-3.000
+Indonesia,IDN,2016,37,World Economic Forum EOS,40.000,WEF Executive Opinion Survey,3.000
+Indonesia,IDN,2016,37,World Justice Project Rule of Law Index,26.000,WJP Rule of Law Index,-11.000
+Indonesia,IDN,2017,37,Bertelsmann Foundation Transformation Index,37.000,Bertelsmann BTI,0.000
+Indonesia,IDN,2017,37,Economist Intelligence Unit Country Ratings,37.000,EIU Country Ratings,0.000
+Indonesia,IDN,2017,37,IMD World Competitiveness Yearbook,41.000,IMD World Competitiveness,4.000
+Indonesia,IDN,2017,37,PERC Asia Risk Guide,32.000,PERC Asia Risk Guide,-5.000
+Indonesia,IDN,2017,37,PRS International Country Risk Guide,50.000,PRS ICRG,13.000
+Indonesia,IDN,2017,37,Global Insights Country Risk Ratings,35.000,S&P Global Insight,-2.000
+Indonesia,IDN,2017,37,Varieties of Democracy Project,30.000,V-Dem,-7.000
+Indonesia,IDN,2017,37,World Economic Forum EOS,50.000,WEF Executive Opinion Survey,13.000
+Indonesia,IDN,2017,37,World Justice Project Rule of Law Index,20.000,WJP Rule of Law Index,-17.000
+Indonesia,IDN,2018,38,Bertelsmann Foundation Transformation Index,37.000,Bertelsmann BTI,-1.000
+Indonesia,IDN,2018,38,Economist Intelligence Unit Country Ratings,37.000,EIU Country Ratings,-1.000
+Indonesia,IDN,2018,38,IMD World Competitiveness Yearbook,38.000,IMD World Competitiveness,0.000
+Indonesia,IDN,2018,38,PERC Asia Risk Guide,33.000,PERC Asia Risk Guide,-5.000
+Indonesia,IDN,2018,38,PRS International Country Risk Guide,50.000,PRS ICRG,12.000
+Indonesia,IDN,2018,38,Global Insights Country Risk Ratings,47.000,S&P Global Insight,9.000
+Indonesia,IDN,2018,38,Varieties of Democracy Project,28.000,V-Dem,-10.000
+Indonesia,IDN,2018,38,World Economic Forum EOS,50.000,WEF Executive Opinion Survey,12.000
+Indonesia,IDN,2018,38,World Justice Project Rule of Law Index,20.000,WJP Rule of Law Index,-18.000
+Indonesia,IDN,2019,40,Bertelsmann Foundation Transformation Index,37.000,Bertelsmann BTI,-3.000
+Indonesia,IDN,2019,40,Economist Intelligence Unit Country Ratings,37.000,EIU Country Ratings,-3.000
+Indonesia,IDN,2019,40,IMD World Competitiveness Yearbook,48.000,IMD World Competitiveness,8.000
+Indonesia,IDN,2019,40,PERC Asia Risk Guide,36.000,PERC Asia Risk Guide,-4.000
+Indonesia,IDN,2019,40,PRS International Country Risk Guide,59.000,PRS ICRG,19.000
+Indonesia,IDN,2019,40,Global Insights Country Risk Ratings,47.000,S&P Global Insight,7.000
+Indonesia,IDN,2019,40,Varieties of Democracy Project,28.000,V-Dem,-12.000
+Indonesia,IDN,2019,40,World Economic Forum EOS,46.000,WEF Executive Opinion Survey,6.000
+Indonesia,IDN,2019,40,World Justice Project Rule of Law Index,21.000,WJP Rule of Law Index,-19.000
+Indonesia,IDN,2020,37,Bertelsmann Foundation Transformation Index,37.000,Bertelsmann BTI,0.000
+Indonesia,IDN,2020,37,Economist Intelligence Unit Country Ratings,37.000,EIU Country Ratings,0.000
+Indonesia,IDN,2020,37,IMD World Competitiveness Yearbook,43.000,IMD World Competitiveness,6.000
+Indonesia,IDN,2020,37,PERC Asia Risk Guide,32.000,PERC Asia Risk Guide,-5.000
+Indonesia,IDN,2020,37,PRS International Country Risk Guide,50.000,PRS ICRG,13.000
+Indonesia,IDN,2020,37,Global Insights Country Risk Ratings,35.000,S&P Global Insight,-2.000
+Indonesia,IDN,2020,37,Varieties of Democracy Project,26.000,V-Dem,-11.000
+Indonesia,IDN,2020,37,World Economic Forum EOS,46.000,WEF Executive Opinion Survey,9.000
+Indonesia,IDN,2020,37,World Justice Project Rule of Law Index,23.000,WJP Rule of Law Index,-14.000
+Indonesia,IDN,2021,38,Bertelsmann Foundation Transformation Index,32.846,Bertelsmann BTI,-5.154
+Indonesia,IDN,2021,38,Economist Intelligence Unit Country Ratings,37.263,EIU Country Ratings,-0.737
+Indonesia,IDN,2021,38,IMD World Competitiveness Yearbook,43.620,IMD World Competitiveness,5.620
+Indonesia,IDN,2021,38,PERC Asia Risk Guide,31.688,PERC Asia Risk Guide,-6.312
+Indonesia,IDN,2021,38,PRS International Country Risk Guide,48.443,PRS ICRG,10.443
+Indonesia,IDN,2021,38,Global Insights Country Risk Ratings,46.737,S&P Global Insight,8.737
+Indonesia,IDN,2021,38,Varieties of Democracy Project,22.466,V-Dem,-15.534
+Indonesia,IDN,2021,38,World Economic Forum EOS,53.447,WEF Executive Opinion Survey,15.447
+Indonesia,IDN,2021,38,World Justice Project Rule of Law Index,23.005,WJP Rule of Law Index,-14.995
+Indonesia,IDN,2022,34,Bertelsmann Foundation Transformation Index,33.000,Bertelsmann BTI,-1.000
+Indonesia,IDN,2022,34,Economist Intelligence Unit Country Ratings,37.000,EIU Country Ratings,3.000
+Indonesia,IDN,2022,34,IMD World Competitiveness Yearbook,39.000,IMD World Competitiveness,5.000
+Indonesia,IDN,2022,34,PERC Asia Risk Guide,29.000,PERC Asia Risk Guide,-5.000
+Indonesia,IDN,2022,34,PRS International Country Risk Guide,35.000,PRS ICRG,1.000
+Indonesia,IDN,2022,34,Global Insights Country Risk Ratings,47.000,S&P Global Insight,13.000
+Indonesia,IDN,2022,34,Varieties of Democracy Project,24.000,V-Dem,-10.000
+Indonesia,IDN,2022,34,World Justice Project Rule of Law Index,24.000,WJP Rule of Law Index,-10.000
+Indonesia,IDN,2023,34,Bertelsmann Foundation Transformation Index,36.835,Bertelsmann BTI,2.835
+Indonesia,IDN,2023,34,Economist Intelligence Unit Country Ratings,37.263,EIU Country Ratings,3.263
+Indonesia,IDN,2023,34,IMD World Competitiveness Yearbook,39.939,IMD World Competitiveness,5.939
+Indonesia,IDN,2023,34,PERC Asia Risk Guide,28.547,PERC Asia Risk Guide,-5.453
+Indonesia,IDN,2023,34,PRS International Country Risk Guide,32.419,PRS ICRG,-1.581
+Indonesia,IDN,2023,34,Global Insights Country Risk Ratings,46.737,S&P Global Insight,12.737
+Indonesia,IDN,2023,34,Varieties of Democracy Project,24.636,V-Dem,-9.364
+Indonesia,IDN,2023,34,World Justice Project Rule of Law Index,23.903,WJP Rule of Law Index,-10.097
+Indonesia,IDN,2024,37,Bertelsmann Foundation Transformation Index,38.534,Bertelsmann BTI,1.534
+Indonesia,IDN,2024,37,Economist Intelligence Unit Country Ratings,34.521,EIU Country Ratings,-2.479
+Indonesia,IDN,2024,37,IMD World Competitiveness Yearbook,44.925,IMD World Competitiveness,7.925
+Indonesia,IDN,2024,37,PERC Asia Risk Guide,38.021,PERC Asia Risk Guide,1.021
+Indonesia,IDN,2024,37,PRS International Country Risk Guide,32.781,PRS ICRG,-4.219
+Indonesia,IDN,2024,37,Global Insights Country Risk Ratings,32.268,S&P Global Insight,-4.732
+Indonesia,IDN,2024,37,Varieties of Democracy Project,22.413,V-Dem,-14.587
+Indonesia,IDN,2024,37,World Economic Forum EOS,60.823,WEF Executive Opinion Survey,23.823
+Indonesia,IDN,2024,37,World Justice Project Rule of Law Index,26.247,WJP Rule of Law Index,-10.753
+Indonesia,IDN,2025,34,Bertelsmann Foundation Transformation Index,29.943,Bertelsmann BTI,-4.057
+Indonesia,IDN,2025,34,Economist Intelligence Unit Country Ratings,34.494,EIU Country Ratings,0.494
+Indonesia,IDN,2025,34,IMD World Competitiveness Yearbook,25.785,IMD World Competitiveness,-8.215
+Indonesia,IDN,2025,34,PERC Asia Risk Guide,33.905,PERC Asia Risk Guide,-0.095
+Indonesia,IDN,2025,34,PRS International Country Risk Guide,32.759,PRS ICRG,-1.241
+Indonesia,IDN,2025,34,Global Insights Country Risk Ratings,32.215,S&P Global Insight,-1.785
+Indonesia,IDN,2025,34,Varieties of Democracy Project,23.100,V-Dem,-10.900
+Indonesia,IDN,2025,34,World Economic Forum EOS,64.524,WEF Executive Opinion Survey,30.524
+Indonesia,IDN,2025,34,World Justice Project Rule of Law Index,27.094,WJP Rule of Law Index,-6.906
+Laos,LAO,2012,21,Bertelsmann Foundation Transformation Index,19.000,Bertelsmann BTI,-2.000
+Laos,LAO,2012,21,Global Insights Country Risk Ratings,22.000,S&P Global Insight,1.000
+Laos,LAO,2012,21,World Bank CPIA,23.000,World Bank CPIA,2.000
+Laos,LAO,2013,26,Bertelsmann Foundation Transformation Index,19.000,Bertelsmann BTI,-7.000
+Laos,LAO,2013,26,Global Insights Country Risk Ratings,22.000,S&P Global Insight,-4.000
+Laos,LAO,2013,26,World Economic Forum EOS,41.000,WEF Executive Opinion Survey,15.000
+Laos,LAO,2013,26,World Bank CPIA,23.000,World Bank CPIA,-3.000
+Laos,LAO,2014,25,Bertelsmann Foundation Transformation Index,19.000,Bertelsmann BTI,-6.000
+Laos,LAO,2014,25,Global Insights Country Risk Ratings,22.000,S&P Global Insight,-3.000
+Laos,LAO,2014,25,World Economic Forum EOS,36.000,WEF Executive Opinion Survey,11.000
+Laos,LAO,2014,25,World Bank CPIA,23.000,World Bank CPIA,-2.000
+Laos,LAO,2015,25,Bertelsmann Foundation Transformation Index,15.000,Bertelsmann BTI,-10.000
+Laos,LAO,2015,25,Global Insights Country Risk Ratings,22.000,S&P Global Insight,-3.000
+Laos,LAO,2015,25,World Economic Forum EOS,40.000,WEF Executive Opinion Survey,15.000
+Laos,LAO,2015,25,World Bank CPIA,23.000,World Bank CPIA,-2.000
+Laos,LAO,2016,30,Bertelsmann Foundation Transformation Index,16.000,Bertelsmann BTI,-14.000
+Laos,LAO,2016,30,Global Insights Country Risk Ratings,34.000,S&P Global Insight,4.000
+Laos,LAO,2016,30,World Economic Forum EOS,45.000,WEF Executive Opinion Survey,15.000
+Laos,LAO,2016,30,World Bank CPIA,24.000,World Bank CPIA,-6.000
+Laos,LAO,2017,29,Bertelsmann Foundation Transformation Index,17.000,Bertelsmann BTI,-12.000
+Laos,LAO,2017,29,Global Insights Country Risk Ratings,35.000,S&P Global Insight,6.000
+Laos,LAO,2017,29,Varieties of Democracy Project,20.000,V-Dem,-9.000
+Laos,LAO,2017,29,World Economic Forum EOS,50.000,WEF Executive Opinion Survey,21.000
+Laos,LAO,2017,29,World Bank CPIA,27.000,World Bank CPIA,-2.000
+Laos,LAO,2018,29,Bertelsmann Foundation Transformation Index,17.000,Bertelsmann BTI,-12.000
+Laos,LAO,2018,29,Global Insights Country Risk Ratings,35.000,S&P Global Insight,6.000
+Laos,LAO,2018,29,Varieties of Democracy Project,17.000,V-Dem,-12.000
+Laos,LAO,2018,29,World Economic Forum EOS,47.000,WEF Executive Opinion Survey,18.000
+Laos,LAO,2018,29,World Bank CPIA,27.000,World Bank CPIA,-2.000
+Laos,LAO,2019,29,Bertelsmann Foundation Transformation Index,21.000,Bertelsmann BTI,-8.000
+Laos,LAO,2019,29,Global Insights Country Risk Ratings,35.000,S&P Global Insight,6.000
+Laos,LAO,2019,29,Varieties of Democracy Project,18.000,V-Dem,-11.000
+Laos,LAO,2019,29,World Economic Forum EOS,46.000,WEF Executive Opinion Survey,17.000
+Laos,LAO,2019,29,World Bank CPIA,27.000,World Bank CPIA,-2.000
+Laos,LAO,2020,29,Bertelsmann Foundation Transformation Index,21.000,Bertelsmann BTI,-8.000
+Laos,LAO,2020,29,Global Insights Country Risk Ratings,35.000,S&P Global Insight,6.000
+Laos,LAO,2020,29,Varieties of Democracy Project,20.000,V-Dem,-9.000
+Laos,LAO,2020,29,World Economic Forum EOS,46.000,WEF Executive Opinion Survey,17.000
+Laos,LAO,2020,29,World Bank CPIA,27.000,World Bank CPIA,-2.000
+Laos,LAO,2021,30,Bertelsmann Foundation Transformation Index,20.877,Bertelsmann BTI,-9.123
+Laos,LAO,2021,30,Global Insights Country Risk Ratings,34.503,S&P Global Insight,4.503
+Laos,LAO,2021,30,Varieties of Democracy Project,24.636,V-Dem,-5.364
+Laos,LAO,2021,30,World Economic Forum EOS,42.925,WEF Executive Opinion Survey,12.925
+Laos,LAO,2021,30,World Bank CPIA,26.780,World Bank CPIA,-3.220
+Laos,LAO,2022,31,Bertelsmann Foundation Transformation Index,21.000,Bertelsmann BTI,-10.000
+Laos,LAO,2022,31,Global Insights Country Risk Ratings,35.000,S&P Global Insight,4.000
+Laos,LAO,2022,31,Varieties of Democracy Project,26.000,V-Dem,-5.000
+Laos,LAO,2022,31,World Economic Forum EOS,47.000,WEF Executive Opinion Survey,16.000
+Laos,LAO,2022,31,World Bank CPIA,27.000,World Bank CPIA,-4.000
+Laos,LAO,2023,28,Bertelsmann Foundation Transformation Index,20.877,Bertelsmann BTI,-7.123
+Laos,LAO,2023,28,Global Insights Country Risk Ratings,34.503,S&P Global Insight,6.503
+Laos,LAO,2023,28,Varieties of Democracy Project,28.977,V-Dem,0.977
+Laos,LAO,2023,28,World Bank CPIA,26.780,World Bank CPIA,-1.220
+Laos,LAO,2024,33,Bertelsmann Foundation Transformation Index,21.341,Bertelsmann BTI,-11.659
+Laos,LAO,2024,33,Global Insights Country Risk Ratings,32.268,S&P Global Insight,-0.732
+Laos,LAO,2024,33,Varieties of Democracy Project,25.835,V-Dem,-7.165
+Laos,LAO,2024,33,World Economic Forum EOS,56.408,WEF Executive Opinion Survey,23.408
+Laos,LAO,2024,33,World Bank CPIA,27.193,World Bank CPIA,-5.807
+Laos,LAO,2025,34,Bertelsmann Foundation Transformation Index,25.644,Bertelsmann BTI,-8.356
+Laos,LAO,2025,34,Global Insights Country Risk Ratings,32.215,S&P Global Insight,-1.785
+Laos,LAO,2025,34,Varieties of Democracy Project,24.470,V-Dem,-9.530
+Laos,LAO,2025,34,World Economic Forum EOS,58.014,WEF Executive Opinion Survey,24.014
+Laos,LAO,2025,34,World Bank CPIA,27.196,World Bank CPIA,-6.804
+Malaysia,MYS,2012,49,Bertelsmann Foundation Transformation Index,53.000,Bertelsmann BTI,4.000
+Malaysia,MYS,2012,49,Economist Intelligence Unit Country Ratings,54.000,EIU Country Ratings,5.000
+Malaysia,MYS,2012,49,IMD World Competitiveness Yearbook,62.000,IMD World Competitiveness,13.000
+Malaysia,MYS,2012,49,PERC Asia Risk Guide,46.000,PERC Asia Risk Guide,-3.000
+Malaysia,MYS,2012,49,PRS International Country Risk Guide,41.000,PRS ICRG,-8.000
+Malaysia,MYS,2012,49,Global Insights Country Risk Ratings,42.000,S&P Global Insight,-7.000
+Malaysia,MYS,2012,49,Transparency International Bribe Payers Survey,31.000,TI Bribe Payers Survey,-18.000
+Malaysia,MYS,2012,49,World Economic Forum EOS,53.000,WEF Executive Opinion Survey,4.000
+Malaysia,MYS,2012,49,World Justice Project Rule of Law Index,62.000,WJP Rule of Law Index,13.000
+Malaysia,MYS,2013,50,Bertelsmann Foundation Transformation Index,49.000,Bertelsmann BTI,-1.000
+Malaysia,MYS,2013,50,Economist Intelligence Unit Country Ratings,54.000,EIU Country Ratings,4.000
+Malaysia,MYS,2013,50,IMD World Competitiveness Yearbook,57.000,IMD World Competitiveness,7.000
+Malaysia,MYS,2013,50,PERC Asia Risk Guide,53.000,PERC Asia Risk Guide,3.000
+Malaysia,MYS,2013,50,PRS International Country Risk Guide,41.000,PRS ICRG,-9.000
+Malaysia,MYS,2013,50,Global Insights Country Risk Ratings,42.000,S&P Global Insight,-8.000
+Malaysia,MYS,2013,50,Transparency International Bribe Payers Survey,31.000,TI Bribe Payers Survey,-19.000
+Malaysia,MYS,2013,50,World Economic Forum EOS,61.000,WEF Executive Opinion Survey,11.000
+Malaysia,MYS,2013,50,World Justice Project Rule of Law Index,62.000,WJP Rule of Law Index,12.000
+Malaysia,MYS,2014,52,Bertelsmann Foundation Transformation Index,49.000,Bertelsmann BTI,-3.000
+Malaysia,MYS,2014,52,Economist Intelligence Unit Country Ratings,54.000,EIU Country Ratings,2.000
+Malaysia,MYS,2014,52,IMD World Competitiveness Yearbook,58.000,IMD World Competitiveness,6.000
+Malaysia,MYS,2014,52,PERC Asia Risk Guide,50.000,PERC Asia Risk Guide,-2.000
+Malaysia,MYS,2014,52,PRS International Country Risk Guide,41.000,PRS ICRG,-11.000
+Malaysia,MYS,2014,52,Global Insights Country Risk Ratings,42.000,S&P Global Insight,-10.000
+Malaysia,MYS,2014,52,World Economic Forum EOS,64.000,WEF Executive Opinion Survey,12.000
+Malaysia,MYS,2014,52,World Justice Project Rule of Law Index,57.000,WJP Rule of Law Index,5.000
+Malaysia,MYS,2015,50,Bertelsmann Foundation Transformation Index,49.000,Bertelsmann BTI,-1.000
+Malaysia,MYS,2015,50,Economist Intelligence Unit Country Ratings,54.000,EIU Country Ratings,4.000
+Malaysia,MYS,2015,50,IMD World Competitiveness Yearbook,53.000,IMD World Competitiveness,3.000
+Malaysia,MYS,2015,50,PERC Asia Risk Guide,56.000,PERC Asia Risk Guide,6.000
+Malaysia,MYS,2015,50,PRS International Country Risk Guide,41.000,PRS ICRG,-9.000
+Malaysia,MYS,2015,50,Global Insights Country Risk Ratings,42.000,S&P Global Insight,-8.000
+Malaysia,MYS,2015,50,World Economic Forum EOS,64.000,WEF Executive Opinion Survey,14.000
+Malaysia,MYS,2015,50,World Justice Project Rule of Law Index,40.000,WJP Rule of Law Index,-10.000
+Malaysia,MYS,2016,49,Bertelsmann Foundation Transformation Index,49.000,Bertelsmann BTI,0.000
+Malaysia,MYS,2016,49,Economist Intelligence Unit Country Ratings,54.000,EIU Country Ratings,5.000
+Malaysia,MYS,2016,49,IMD World Competitiveness Yearbook,52.000,IMD World Competitiveness,3.000
+Malaysia,MYS,2016,49,PERC Asia Risk Guide,44.000,PERC Asia Risk Guide,-5.000
+Malaysia,MYS,2016,49,PRS International Country Risk Guide,41.000,PRS ICRG,-8.000
+Malaysia,MYS,2016,49,Global Insights Country Risk Ratings,59.000,S&P Global Insight,10.000
+Malaysia,MYS,2016,49,World Economic Forum EOS,56.000,WEF Executive Opinion Survey,7.000
+Malaysia,MYS,2016,49,World Justice Project Rule of Law Index,41.000,WJP Rule of Law Index,-8.000
+Malaysia,MYS,2017,47,Bertelsmann Foundation Transformation Index,37.000,Bertelsmann BTI,-10.000
+Malaysia,MYS,2017,47,Economist Intelligence Unit Country Ratings,55.000,EIU Country Ratings,8.000
+Malaysia,MYS,2017,47,IMD World Competitiveness Yearbook,48.000,IMD World Competitiveness,1.000
+Malaysia,MYS,2017,47,PERC Asia Risk Guide,42.000,PERC Asia Risk Guide,-5.000
+Malaysia,MYS,2017,47,PRS International Country Risk Guide,41.000,PRS ICRG,-6.000
+Malaysia,MYS,2017,47,Global Insights Country Risk Ratings,47.000,S&P Global Insight,0.000
+Malaysia,MYS,2017,47,Varieties of Democracy Project,43.000,V-Dem,-4.000
+Malaysia,MYS,2017,47,World Economic Forum EOS,63.000,WEF Executive Opinion Survey,16.000
+Malaysia,MYS,2017,47,World Justice Project Rule of Law Index,45.000,WJP Rule of Law Index,-2.000
+Malaysia,MYS,2018,47,Bertelsmann Foundation Transformation Index,37.000,Bertelsmann BTI,-10.000
+Malaysia,MYS,2018,47,Economist Intelligence Unit Country Ratings,55.000,EIU Country Ratings,8.000
+Malaysia,MYS,2018,47,IMD World Competitiveness Yearbook,47.000,IMD World Competitiveness,0.000
+Malaysia,MYS,2018,47,PERC Asia Risk Guide,41.000,PERC Asia Risk Guide,-6.000
+Malaysia,MYS,2018,47,PRS International Country Risk Guide,41.000,PRS ICRG,-6.000
+Malaysia,MYS,2018,47,Global Insights Country Risk Ratings,47.000,S&P Global Insight,0.000
+Malaysia,MYS,2018,47,Varieties of Democracy Project,47.000,V-Dem,0.000
+Malaysia,MYS,2018,47,World Economic Forum EOS,66.000,WEF Executive Opinion Survey,19.000
+Malaysia,MYS,2018,47,World Justice Project Rule of Law Index,45.000,WJP Rule of Law Index,-2.000
+Malaysia,MYS,2019,53,Bertelsmann Foundation Transformation Index,53.000,Bertelsmann BTI,0.000
+Malaysia,MYS,2019,53,Economist Intelligence Unit Country Ratings,55.000,EIU Country Ratings,2.000
+Malaysia,MYS,2019,53,IMD World Competitiveness Yearbook,56.000,IMD World Competitiveness,3.000
+Malaysia,MYS,2019,53,PERC Asia Risk Guide,46.000,PERC Asia Risk Guide,-7.000
+Malaysia,MYS,2019,53,PRS International Country Risk Guide,41.000,PRS ICRG,-12.000
+Malaysia,MYS,2019,53,Global Insights Country Risk Ratings,59.000,S&P Global Insight,6.000
+Malaysia,MYS,2019,53,Varieties of Democracy Project,60.000,V-Dem,7.000
+Malaysia,MYS,2019,53,World Economic Forum EOS,62.000,WEF Executive Opinion Survey,9.000
+Malaysia,MYS,2019,53,World Justice Project Rule of Law Index,49.000,WJP Rule of Law Index,-4.000
+Malaysia,MYS,2020,51,Bertelsmann Foundation Transformation Index,53.000,Bertelsmann BTI,2.000
+Malaysia,MYS,2020,51,Economist Intelligence Unit Country Ratings,55.000,EIU Country Ratings,4.000
+Malaysia,MYS,2020,51,IMD World Competitiveness Yearbook,51.000,IMD World Competitiveness,0.000
+Malaysia,MYS,2020,51,PERC Asia Risk Guide,35.000,PERC Asia Risk Guide,-16.000
+Malaysia,MYS,2020,51,PRS International Country Risk Guide,41.000,PRS ICRG,-10.000
+Malaysia,MYS,2020,51,Global Insights Country Risk Ratings,59.000,S&P Global Insight,8.000
+Malaysia,MYS,2020,51,Varieties of Democracy Project,54.000,V-Dem,3.000
+Malaysia,MYS,2020,51,World Economic Forum EOS,62.000,WEF Executive Opinion Survey,11.000
+Malaysia,MYS,2020,51,World Justice Project Rule of Law Index,52.000,WJP Rule of Law Index,1.000
+Malaysia,MYS,2021,48,Bertelsmann Foundation Transformation Index,48.804,Bertelsmann BTI,0.804
+Malaysia,MYS,2021,48,Economist Intelligence Unit Country Ratings,54.734,EIU Country Ratings,6.734
+Malaysia,MYS,2021,48,IMD World Competitiveness Yearbook,42.850,IMD World Competitiveness,-5.150
+Malaysia,MYS,2021,48,PERC Asia Risk Guide,38.067,PERC Asia Risk Guide,-9.933
+Malaysia,MYS,2021,48,PRS International Country Risk Guide,41.127,PRS ICRG,-6.873
+Malaysia,MYS,2021,48,Global Insights Country Risk Ratings,58.971,S&P Global Insight,10.971
+Malaysia,MYS,2021,48,Varieties of Democracy Project,49.232,V-Dem,1.232
+Malaysia,MYS,2021,48,World Economic Forum EOS,54.149,WEF Executive Opinion Survey,6.149
+Malaysia,MYS,2021,48,World Justice Project Rule of Law Index,48.157,WJP Rule of Law Index,0.157
+Malaysia,MYS,2022,47,Bertelsmann Foundation Transformation Index,49.000,Bertelsmann BTI,2.000
+Malaysia,MYS,2022,47,Economist Intelligence Unit Country Ratings,55.000,EIU Country Ratings,8.000
+Malaysia,MYS,2022,47,IMD World Competitiveness Yearbook,40.000,IMD World Competitiveness,-7.000
+Malaysia,MYS,2022,47,PERC Asia Risk Guide,37.000,PERC Asia Risk Guide,-10.000
+Malaysia,MYS,2022,47,PRS International Country Risk Guide,41.000,PRS ICRG,-6.000
+Malaysia,MYS,2022,47,Global Insights Country Risk Ratings,59.000,S&P Global Insight,12.000
+Malaysia,MYS,2022,47,Varieties of Democracy Project,49.000,V-Dem,2.000
+Malaysia,MYS,2022,47,World Economic Forum EOS,47.000,WEF Executive Opinion Survey,0.000
+Malaysia,MYS,2022,47,World Justice Project Rule of Law Index,45.000,WJP Rule of Law Index,-2.000
+Malaysia,MYS,2023,50,Bertelsmann Foundation Transformation Index,48.804,Bertelsmann BTI,-1.196
+Malaysia,MYS,2023,50,Economist Intelligence Unit Country Ratings,54.734,EIU Country Ratings,4.734
+Malaysia,MYS,2023,50,IMD World Competitiveness Yearbook,47.215,IMD World Competitiveness,-2.785
+Malaysia,MYS,2023,50,PERC Asia Risk Guide,41.208,PERC Asia Risk Guide,-8.792
+Malaysia,MYS,2023,50,PRS International Country Risk Guide,49.836,PRS ICRG,-0.164
+Malaysia,MYS,2023,50,Global Insights Country Risk Ratings,58.971,S&P Global Insight,8.971
+Malaysia,MYS,2023,50,Varieties of Democracy Project,50.679,V-Dem,0.679
+Malaysia,MYS,2023,50,World Economic Forum EOS,46.959,WEF Executive Opinion Survey,-3.041
+Malaysia,MYS,2023,50,World Justice Project Rule of Law Index,47.258,WJP Rule of Law Index,-2.742
+Malaysia,MYS,2024,50,Bertelsmann Foundation Transformation Index,51.428,Bertelsmann BTI,1.428
+Malaysia,MYS,2024,50,Economist Intelligence Unit Country Ratings,50.630,EIU Country Ratings,0.630
+Malaysia,MYS,2024,50,IMD World Competitiveness Yearbook,38.320,IMD World Competitiveness,-11.680
+Malaysia,MYS,2024,50,PERC Asia Risk Guide,44.649,PERC Asia Risk Guide,-5.351
+Malaysia,MYS,2024,50,PRS International Country Risk Guide,50.930,PRS ICRG,0.930
+Malaysia,MYS,2024,50,Global Insights Country Risk Ratings,58.851,S&P Global Insight,8.851
+Malaysia,MYS,2024,50,Varieties of Democracy Project,53.213,V-Dem,3.213
+Malaysia,MYS,2024,50,World Economic Forum EOS,50.365,WEF Executive Opinion Survey,0.365
+Malaysia,MYS,2024,50,World Justice Project Rule of Law Index,47.956,WJP Rule of Law Index,-2.044
+Malaysia,MYS,2025,52,Bertelsmann Foundation Transformation Index,51.436,Bertelsmann BTI,-0.564
+Malaysia,MYS,2025,52,Economist Intelligence Unit Country Ratings,50.609,EIU Country Ratings,-1.391
+Malaysia,MYS,2025,52,IMD World Competitiveness Yearbook,49.878,IMD World Competitiveness,-2.122
+Malaysia,MYS,2025,52,PERC Asia Risk Guide,40.043,PERC Asia Risk Guide,-11.957
+Malaysia,MYS,2025,52,PRS International Country Risk Guide,53.274,PRS ICRG,1.274
+Malaysia,MYS,2025,52,Global Insights Country Risk Ratings,58.821,S&P Global Insight,6.821
+Malaysia,MYS,2025,52,Varieties of Democracy Project,53.222,V-Dem,1.222
+Malaysia,MYS,2025,52,World Economic Forum EOS,63.594,WEF Executive Opinion Survey,11.594
+Malaysia,MYS,2025,52,World Justice Project Rule of Law Index,47.072,WJP Rule of Law Index,-4.928
+Myanmar,MMR,2012,15,Bertelsmann Foundation Transformation Index,6.000,Bertelsmann BTI,-9.000
+Myanmar,MMR,2012,15,Economist Intelligence Unit Country Ratings,21.000,EIU Country Ratings,6.000
+Myanmar,MMR,2012,15,PRS International Country Risk Guide,21.000,PRS ICRG,6.000
+Myanmar,MMR,2012,15,Global Insights Country Risk Ratings,11.000,S&P Global Insight,-4.000
+Myanmar,MMR,2013,21,Bertelsmann Foundation Transformation Index,15.000,Bertelsmann BTI,-6.000
+Myanmar,MMR,2013,21,Economist Intelligence Unit Country Ratings,21.000,EIU Country Ratings,0.000
+Myanmar,MMR,2013,21,PERC Asia Risk Guide,39.000,PERC Asia Risk Guide,18.000
+Myanmar,MMR,2013,21,PRS International Country Risk Guide,21.000,PRS ICRG,0.000
+Myanmar,MMR,2013,21,Global Insights Country Risk Ratings,11.000,S&P Global Insight,-10.000
+Myanmar,MMR,2013,21,World Economic Forum EOS,17.000,WEF Executive Opinion Survey,-4.000
+Myanmar,MMR,2014,21,Bertelsmann Foundation Transformation Index,15.000,Bertelsmann BTI,-6.000
+Myanmar,MMR,2014,21,Economist Intelligence Unit Country Ratings,21.000,EIU Country Ratings,0.000
+Myanmar,MMR,2014,21,PRS International Country Risk Guide,21.000,PRS ICRG,0.000
+Myanmar,MMR,2014,21,Global Insights Country Risk Ratings,11.000,S&P Global Insight,-10.000
+Myanmar,MMR,2014,21,World Economic Forum EOS,20.000,WEF Executive Opinion Survey,-1.000
+Myanmar,MMR,2014,21,World Justice Project Rule of Law Index,35.000,WJP Rule of Law Index,14.000
+Myanmar,MMR,2014,21,World Bank CPIA,23.000,World Bank CPIA,2.000
+Myanmar,MMR,2015,22,Bertelsmann Foundation Transformation Index,19.000,Bertelsmann BTI,-3.000
+Myanmar,MMR,2015,22,Economist Intelligence Unit Country Ratings,21.000,EIU Country Ratings,-1.000
+Myanmar,MMR,2015,22,PRS International Country Risk Guide,21.000,PRS ICRG,-1.000
+Myanmar,MMR,2015,22,Global Insights Country Risk Ratings,11.000,S&P Global Insight,-11.000
+Myanmar,MMR,2015,22,World Economic Forum EOS,27.000,WEF Executive Opinion Survey,5.000
+Myanmar,MMR,2015,22,World Justice Project Rule of Law Index,19.000,WJP Rule of Law Index,-3.000
+Myanmar,MMR,2015,22,World Bank CPIA,35.000,World Bank CPIA,13.000
+Myanmar,MMR,2016,28,Bertelsmann Foundation Transformation Index,20.000,Bertelsmann BTI,-8.000
+Myanmar,MMR,2016,28,Economist Intelligence Unit Country Ratings,19.000,EIU Country Ratings,-9.000
+Myanmar,MMR,2016,28,PRS International Country Risk Guide,24.000,PRS ICRG,-4.000
+Myanmar,MMR,2016,28,Global Insights Country Risk Ratings,22.000,S&P Global Insight,-6.000
+Myanmar,MMR,2016,28,Varieties of Democracy Project,50.000,V-Dem,22.000
+Myanmar,MMR,2016,28,World Economic Forum EOS,23.000,WEF Executive Opinion Survey,-5.000
+Myanmar,MMR,2016,28,World Justice Project Rule of Law Index,27.000,WJP Rule of Law Index,-1.000
+Myanmar,MMR,2016,28,World Bank CPIA,35.000,World Bank CPIA,7.000
+Myanmar,MMR,2017,30,Bertelsmann Foundation Transformation Index,21.000,Bertelsmann BTI,-9.000
+Myanmar,MMR,2017,30,Economist Intelligence Unit Country Ratings,20.000,EIU Country Ratings,-10.000
+Myanmar,MMR,2017,30,PRS International Country Risk Guide,32.000,PRS ICRG,2.000
+Myanmar,MMR,2017,30,Global Insights Country Risk Ratings,22.000,S&P Global Insight,-8.000
+Myanmar,MMR,2017,30,Varieties of Democracy Project,49.000,V-Dem,19.000
+Myanmar,MMR,2017,30,World Justice Project Rule of Law Index,30.000,WJP Rule of Law Index,0.000
+Myanmar,MMR,2017,30,World Bank CPIA,35.000,World Bank CPIA,5.000
+Myanmar,MMR,2018,29,Bertelsmann Foundation Transformation Index,21.000,Bertelsmann BTI,-8.000
+Myanmar,MMR,2018,29,Economist Intelligence Unit Country Ratings,20.000,EIU Country Ratings,-9.000
+Myanmar,MMR,2018,29,PRS International Country Risk Guide,32.000,PRS ICRG,3.000
+Myanmar,MMR,2018,29,Global Insights Country Risk Ratings,22.000,S&P Global Insight,-7.000
+Myanmar,MMR,2018,29,Varieties of Democracy Project,50.000,V-Dem,21.000
+Myanmar,MMR,2018,29,World Justice Project Rule of Law Index,30.000,WJP Rule of Law Index,1.000
+Myanmar,MMR,2018,29,World Bank CPIA,27.000,World Bank CPIA,-2.000
+Myanmar,MMR,2019,29,Bertelsmann Foundation Transformation Index,21.000,Bertelsmann BTI,-8.000
+Myanmar,MMR,2019,29,Economist Intelligence Unit Country Ratings,20.000,EIU Country Ratings,-9.000
+Myanmar,MMR,2019,29,PRS International Country Risk Guide,32.000,PRS ICRG,3.000
+Myanmar,MMR,2019,29,Global Insights Country Risk Ratings,22.000,S&P Global Insight,-7.000
+Myanmar,MMR,2019,29,Varieties of Democracy Project,52.000,V-Dem,23.000
+Myanmar,MMR,2019,29,World Justice Project Rule of Law Index,28.000,WJP Rule of Law Index,-1.000
+Myanmar,MMR,2019,29,World Bank CPIA,27.000,World Bank CPIA,-2.000
+Myanmar,MMR,2020,28,Bertelsmann Foundation Transformation Index,21.000,Bertelsmann BTI,-7.000
+Myanmar,MMR,2020,28,Economist Intelligence Unit Country Ratings,20.000,EIU Country Ratings,-8.000
+Myanmar,MMR,2020,28,PRS International Country Risk Guide,32.000,PRS ICRG,4.000
+Myanmar,MMR,2020,28,Global Insights Country Risk Ratings,22.000,S&P Global Insight,-6.000
+Myanmar,MMR,2020,28,Varieties of Democracy Project,49.000,V-Dem,21.000
+Myanmar,MMR,2020,28,World Justice Project Rule of Law Index,27.000,WJP Rule of Law Index,-1.000
+Myanmar,MMR,2020,28,World Bank CPIA,27.000,World Bank CPIA,-1.000
+Myanmar,MMR,2021,28,Bertelsmann Foundation Transformation Index,24.866,Bertelsmann BTI,-3.134
+Myanmar,MMR,2021,28,Economist Intelligence Unit Country Ratings,19.793,EIU Country Ratings,-8.207
+Myanmar,MMR,2021,28,PRS International Country Risk Guide,31.025,PRS ICRG,3.025
+Myanmar,MMR,2021,28,Global Insights Country Risk Ratings,22.452,S&P Global Insight,-5.548
+Myanmar,MMR,2021,28,Varieties of Democracy Project,50.679,V-Dem,22.679
+Myanmar,MMR,2021,28,World Justice Project Rule of Law Index,23.903,WJP Rule of Law Index,-4.097
+Myanmar,MMR,2021,28,World Bank CPIA,26.780,World Bank CPIA,-1.220
+Myanmar,MMR,2022,23,Bertelsmann Foundation Transformation Index,25.000,Bertelsmann BTI,2.000
+Myanmar,MMR,2022,23,Economist Intelligence Unit Country Ratings,20.000,EIU Country Ratings,-3.000
+Myanmar,MMR,2022,23,PRS International Country Risk Guide,24.000,PRS ICRG,1.000
+Myanmar,MMR,2022,23,Global Insights Country Risk Ratings,22.000,S&P Global Insight,-1.000
+Myanmar,MMR,2022,23,Varieties of Democracy Project,34.000,V-Dem,11.000
+Myanmar,MMR,2022,23,World Justice Project Rule of Law Index,24.000,WJP Rule of Law Index,1.000
+Myanmar,MMR,2022,23,World Bank CPIA,10.000,World Bank CPIA,-13.000
+Myanmar,MMR,2023,20,Bertelsmann Foundation Transformation Index,8.908,Bertelsmann BTI,-11.092
+Myanmar,MMR,2023,20,Economist Intelligence Unit Country Ratings,19.793,EIU Country Ratings,-0.207
+Myanmar,MMR,2023,20,PRS International Country Risk Guide,23.710,PRS ICRG,3.710
+Myanmar,MMR,2023,20,Global Insights Country Risk Ratings,22.452,S&P Global Insight,2.452
+Myanmar,MMR,2023,20,Varieties of Democracy Project,34.040,V-Dem,14.040
+Myanmar,MMR,2023,20,World Justice Project Rule of Law Index,22.107,WJP Rule of Law Index,2.107
+Myanmar,MMR,2023,20,World Bank CPIA,10.118,World Bank CPIA,-9.882
+Myanmar,MMR,2024,16,Bertelsmann Foundation Transformation Index,8.447,Bertelsmann BTI,-7.553
+Myanmar,MMR,2024,16,Economist Intelligence Unit Country Ratings,18.412,EIU Country Ratings,2.412
+Myanmar,MMR,2024,16,PRS International Country Risk Guide,23.707,PRS ICRG,7.707
+Myanmar,MMR,2024,16,Global Insights Country Risk Ratings,19.175,S&P Global Insight,3.175
+Myanmar,MMR,2024,16,Varieties of Democracy Project,20.360,V-Dem,4.360
+Myanmar,MMR,2024,16,World Justice Project Rule of Law Index,21.037,WJP Rule of Law Index,5.037
+Myanmar,MMR,2024,16,World Bank CPIA,3.236,World Bank CPIA,-12.764
+Myanmar,MMR,2025,16,Bertelsmann Foundation Transformation Index,8.450,Bertelsmann BTI,-7.550
+Myanmar,MMR,2025,16,Economist Intelligence Unit Country Ratings,18.380,EIU Country Ratings,2.380
+Myanmar,MMR,2025,16,PRS International Country Risk Guide,23.681,PRS ICRG,7.681
+Myanmar,MMR,2025,16,Global Insights Country Risk Ratings,19.110,S&P Global Insight,3.110
+Myanmar,MMR,2025,16,Varieties of Democracy Project,18.308,V-Dem,2.308
+Myanmar,MMR,2025,16,World Justice Project Rule of Law Index,19.277,WJP Rule of Law Index,3.277
+Myanmar,MMR,2025,16,World Bank CPIA,3.235,World Bank CPIA,-12.765
+Philippines,PHL,2012,34,Bertelsmann Foundation Transformation Index,36.000,Bertelsmann BTI,2.000
+Philippines,PHL,2012,34,Economist Intelligence Unit Country Ratings,21.000,EIU Country Ratings,-13.000
+Philippines,PHL,2012,34,IMD World Competitiveness Yearbook,36.000,IMD World Competitiveness,2.000
+Philippines,PHL,2012,34,PERC Asia Risk Guide,26.000,PERC Asia Risk Guide,-8.000
+Philippines,PHL,2012,34,PRS International Country Risk Guide,31.000,PRS ICRG,-3.000
+Philippines,PHL,2012,34,Global Insights Country Risk Ratings,42.000,S&P Global Insight,8.000
+Philippines,PHL,2012,34,Transparency International Bribe Payers Survey,38.000,TI Bribe Payers Survey,4.000
+Philippines,PHL,2012,34,World Economic Forum EOS,37.000,WEF Executive Opinion Survey,3.000
+Philippines,PHL,2012,34,World Justice Project Rule of Law Index,34.000,WJP Rule of Law Index,0.000
+Philippines,PHL,2013,36,Bertelsmann Foundation Transformation Index,45.000,Bertelsmann BTI,9.000
+Philippines,PHL,2013,36,Economist Intelligence Unit Country Ratings,21.000,EIU Country Ratings,-15.000
+Philippines,PHL,2013,36,IMD World Competitiveness Yearbook,38.000,IMD World Competitiveness,2.000
+Philippines,PHL,2013,36,PERC Asia Risk Guide,31.000,PERC Asia Risk Guide,-5.000
+Philippines,PHL,2013,36,PRS International Country Risk Guide,31.000,PRS ICRG,-5.000
+Philippines,PHL,2013,36,Global Insights Country Risk Ratings,42.000,S&P Global Insight,6.000
+Philippines,PHL,2013,36,Transparency International Bribe Payers Survey,38.000,TI Bribe Payers Survey,2.000
+Philippines,PHL,2013,36,World Economic Forum EOS,41.000,WEF Executive Opinion Survey,5.000
+Philippines,PHL,2013,36,World Justice Project Rule of Law Index,34.000,WJP Rule of Law Index,-2.000
+Philippines,PHL,2014,38,Bertelsmann Foundation Transformation Index,45.000,Bertelsmann BTI,7.000
+Philippines,PHL,2014,38,Economist Intelligence Unit Country Ratings,38.000,EIU Country Ratings,0.000
+Philippines,PHL,2014,38,IMD World Competitiveness Yearbook,33.000,IMD World Competitiveness,-5.000
+Philippines,PHL,2014,38,PERC Asia Risk Guide,33.000,PERC Asia Risk Guide,-5.000
+Philippines,PHL,2014,38,PRS International Country Risk Guide,41.000,PRS ICRG,3.000
+Philippines,PHL,2014,38,Global Insights Country Risk Ratings,32.000,S&P Global Insight,-6.000
+Philippines,PHL,2014,38,World Economic Forum EOS,43.000,WEF Executive Opinion Survey,5.000
+Philippines,PHL,2014,38,World Justice Project Rule of Law Index,42.000,WJP Rule of Law Index,4.000
+Philippines,PHL,2015,35,Bertelsmann Foundation Transformation Index,36.000,Bertelsmann BTI,1.000
+Philippines,PHL,2015,35,Economist Intelligence Unit Country Ratings,38.000,EIU Country Ratings,3.000
+Philippines,PHL,2015,35,IMD World Competitiveness Yearbook,33.000,IMD World Competitiveness,-2.000
+Philippines,PHL,2015,35,PERC Asia Risk Guide,37.000,PERC Asia Risk Guide,2.000
+Philippines,PHL,2015,35,PRS International Country Risk Guide,41.000,PRS ICRG,6.000
+Philippines,PHL,2015,35,Global Insights Country Risk Ratings,32.000,S&P Global Insight,-3.000
+Philippines,PHL,2015,35,World Economic Forum EOS,36.000,WEF Executive Opinion Survey,1.000
+Philippines,PHL,2015,35,World Justice Project Rule of Law Index,23.000,WJP Rule of Law Index,-12.000
+Philippines,PHL,2016,35,Bertelsmann Foundation Transformation Index,36.000,Bertelsmann BTI,1.000
+Philippines,PHL,2016,35,Economist Intelligence Unit Country Ratings,37.000,EIU Country Ratings,2.000
+Philippines,PHL,2016,35,IMD World Competitiveness Yearbook,31.000,IMD World Competitiveness,-4.000
+Philippines,PHL,2016,35,PERC Asia Risk Guide,43.000,PERC Asia Risk Guide,8.000
+Philippines,PHL,2016,35,PRS International Country Risk Guide,41.000,PRS ICRG,6.000
+Philippines,PHL,2016,35,Global Insights Country Risk Ratings,34.000,S&P Global Insight,-1.000
+Philippines,PHL,2016,35,Varieties of Democracy Project,36.000,V-Dem,1.000
+Philippines,PHL,2016,35,World Economic Forum EOS,29.000,WEF Executive Opinion Survey,-6.000
+Philippines,PHL,2016,35,World Justice Project Rule of Law Index,31.000,WJP Rule of Law Index,-4.000
+Philippines,PHL,2017,34,Bertelsmann Foundation Transformation Index,37.000,Bertelsmann BTI,3.000
+Philippines,PHL,2017,34,Economist Intelligence Unit Country Ratings,37.000,EIU Country Ratings,3.000
+Philippines,PHL,2017,34,IMD World Competitiveness Yearbook,33.000,IMD World Competitiveness,-1.000
+Philippines,PHL,2017,34,PERC Asia Risk Guide,39.000,PERC Asia Risk Guide,5.000
+Philippines,PHL,2017,34,PRS International Country Risk Guide,41.000,PRS ICRG,7.000
+Philippines,PHL,2017,34,Global Insights Country Risk Ratings,35.000,S&P Global Insight,1.000
+Philippines,PHL,2017,34,Varieties of Democracy Project,38.000,V-Dem,4.000
+Philippines,PHL,2017,34,World Economic Forum EOS,24.000,WEF Executive Opinion Survey,-10.000
+Philippines,PHL,2017,34,World Justice Project Rule of Law Index,27.000,WJP Rule of Law Index,-7.000
+Philippines,PHL,2018,36,Bertelsmann Foundation Transformation Index,37.000,Bertelsmann BTI,1.000
+Philippines,PHL,2018,36,Economist Intelligence Unit Country Ratings,37.000,EIU Country Ratings,1.000
+Philippines,PHL,2018,36,IMD World Competitiveness Yearbook,31.000,IMD World Competitiveness,-5.000
+Philippines,PHL,2018,36,PERC Asia Risk Guide,40.000,PERC Asia Risk Guide,4.000
+Philippines,PHL,2018,36,PRS International Country Risk Guide,41.000,PRS ICRG,5.000
+Philippines,PHL,2018,36,Global Insights Country Risk Ratings,35.000,S&P Global Insight,-1.000
+Philippines,PHL,2018,36,Varieties of Democracy Project,36.000,V-Dem,0.000
+Philippines,PHL,2018,36,World Economic Forum EOS,40.000,WEF Executive Opinion Survey,4.000
+Philippines,PHL,2018,36,World Justice Project Rule of Law Index,27.000,WJP Rule of Law Index,-9.000
+Philippines,PHL,2019,34,Bertelsmann Foundation Transformation Index,33.000,Bertelsmann BTI,-1.000
+Philippines,PHL,2019,34,Economist Intelligence Unit Country Ratings,37.000,EIU Country Ratings,3.000
+Philippines,PHL,2019,34,IMD World Competitiveness Yearbook,29.000,IMD World Competitiveness,-5.000
+Philippines,PHL,2019,34,PERC Asia Risk Guide,39.000,PERC Asia Risk Guide,5.000
+Philippines,PHL,2019,34,PRS International Country Risk Guide,41.000,PRS ICRG,7.000
+Philippines,PHL,2019,34,Global Insights Country Risk Ratings,35.000,S&P Global Insight,1.000
+Philippines,PHL,2019,34,Varieties of Democracy Project,30.000,V-Dem,-4.000
+Philippines,PHL,2019,34,World Economic Forum EOS,32.000,WEF Executive Opinion Survey,-2.000
+Philippines,PHL,2019,34,World Justice Project Rule of Law Index,27.000,WJP Rule of Law Index,-7.000
+Philippines,PHL,2020,34,Bertelsmann Foundation Transformation Index,33.000,Bertelsmann BTI,-1.000
+Philippines,PHL,2020,34,Economist Intelligence Unit Country Ratings,37.000,EIU Country Ratings,3.000
+Philippines,PHL,2020,34,IMD World Competitiveness Yearbook,34.000,IMD World Competitiveness,0.000
+Philippines,PHL,2020,34,PERC Asia Risk Guide,38.000,PERC Asia Risk Guide,4.000
+Philippines,PHL,2020,34,PRS International Country Risk Guide,41.000,PRS ICRG,7.000
+Philippines,PHL,2020,34,Global Insights Country Risk Ratings,35.000,S&P Global Insight,1.000
+Philippines,PHL,2020,34,Varieties of Democracy Project,28.000,V-Dem,-6.000
+Philippines,PHL,2020,34,World Economic Forum EOS,32.000,WEF Executive Opinion Survey,-2.000
+Philippines,PHL,2020,34,World Justice Project Rule of Law Index,27.000,WJP Rule of Law Index,-7.000
+Philippines,PHL,2021,33,Bertelsmann Foundation Transformation Index,32.846,Bertelsmann BTI,-0.154
+Philippines,PHL,2021,33,Economist Intelligence Unit Country Ratings,37.263,EIU Country Ratings,4.263
+Philippines,PHL,2021,33,IMD World Competitiveness Yearbook,29.667,IMD World Competitiveness,-3.333
+Philippines,PHL,2021,33,PERC Asia Risk Guide,37.674,PERC Asia Risk Guide,4.674
+Philippines,PHL,2021,33,PRS International Country Risk Guide,41.127,PRS ICRG,8.127
+Philippines,PHL,2021,33,Global Insights Country Risk Ratings,34.503,S&P Global Insight,1.503
+Philippines,PHL,2021,33,Varieties of Democracy Project,28.977,V-Dem,-4.023
+Philippines,PHL,2021,33,World Economic Forum EOS,31.877,WEF Executive Opinion Survey,-1.123
+Philippines,PHL,2021,33,World Justice Project Rule of Law Index,25.700,WJP Rule of Law Index,-7.300
+Philippines,PHL,2022,33,Bertelsmann Foundation Transformation Index,33.000,Bertelsmann BTI,0.000
+Philippines,PHL,2022,33,Economist Intelligence Unit Country Ratings,37.000,EIU Country Ratings,4.000
+Philippines,PHL,2022,33,IMD World Competitiveness Yearbook,30.000,IMD World Competitiveness,-3.000
+Philippines,PHL,2022,33,PERC Asia Risk Guide,37.000,PERC Asia Risk Guide,4.000
+Philippines,PHL,2022,33,PRS International Country Risk Guide,41.000,PRS ICRG,8.000
+Philippines,PHL,2022,33,Global Insights Country Risk Ratings,35.000,S&P Global Insight,2.000
+Philippines,PHL,2022,33,Varieties of Democracy Project,28.000,V-Dem,-5.000
+Philippines,PHL,2022,33,World Economic Forum EOS,34.000,WEF Executive Opinion Survey,1.000
+Philippines,PHL,2022,33,World Justice Project Rule of Law Index,26.000,WJP Rule of Law Index,-7.000
+Philippines,PHL,2023,34,Bertelsmann Foundation Transformation Index,32.846,Bertelsmann BTI,-1.154
+Philippines,PHL,2023,34,Economist Intelligence Unit Country Ratings,37.263,EIU Country Ratings,3.263
+Philippines,PHL,2023,34,IMD World Competitiveness Yearbook,30.951,IMD World Competitiveness,-3.049
+Philippines,PHL,2023,34,PERC Asia Risk Guide,36.104,PERC Asia Risk Guide,2.104
+Philippines,PHL,2023,34,PRS International Country Risk Guide,41.127,PRS ICRG,7.127
+Philippines,PHL,2023,34,Global Insights Country Risk Ratings,34.503,S&P Global Insight,0.503
+Philippines,PHL,2023,34,Varieties of Democracy Project,24.636,V-Dem,-9.364
+Philippines,PHL,2023,34,World Economic Forum EOS,41.172,WEF Executive Opinion Survey,7.172
+Philippines,PHL,2023,34,World Justice Project Rule of Law Index,23.903,WJP Rule of Law Index,-10.097
+Philippines,PHL,2024,33,Bertelsmann Foundation Transformation Index,34.236,Bertelsmann BTI,1.236
+Philippines,PHL,2024,33,Economist Intelligence Unit Country Ratings,34.521,EIU Country Ratings,1.521
+Philippines,PHL,2024,33,IMD World Competitiveness Yearbook,21.250,IMD World Competitiveness,-11.750
+Philippines,PHL,2024,33,PERC Asia Risk Guide,42.868,PERC Asia Risk Guide,9.868
+Philippines,PHL,2024,33,PRS International Country Risk Guide,41.130,PRS ICRG,8.130
+Philippines,PHL,2024,33,Global Insights Country Risk Ratings,32.268,S&P Global Insight,-0.732
+Philippines,PHL,2024,33,Varieties of Democracy Project,19.675,V-Dem,-13.325
+Philippines,PHL,2024,33,World Economic Forum EOS,45.484,WEF Executive Opinion Survey,12.484
+Philippines,PHL,2024,33,World Justice Project Rule of Law Index,24.510,WJP Rule of Law Index,-8.490
+Philippines,PHL,2025,32,Bertelsmann Foundation Transformation Index,34.241,Bertelsmann BTI,2.241
+Philippines,PHL,2025,32,Economist Intelligence Unit Country Ratings,34.494,EIU Country Ratings,2.494
+Philippines,PHL,2025,32,IMD World Competitiveness Yearbook,18.160,IMD World Competitiveness,-13.840
+Philippines,PHL,2025,32,PERC Asia Risk Guide,43.508,PERC Asia Risk Guide,11.508
+Philippines,PHL,2025,32,PRS International Country Risk Guide,37.298,PRS ICRG,5.298
+Philippines,PHL,2025,32,Global Insights Country Risk Ratings,32.215,S&P Global Insight,0.215
+Philippines,PHL,2025,32,Varieties of Democracy Project,16.939,V-Dem,-15.061
+Philippines,PHL,2025,32,World Economic Forum EOS,50.574,WEF Executive Opinion Survey,18.574
+Philippines,PHL,2025,32,World Justice Project Rule of Law Index,24.488,WJP Rule of Law Index,-7.512
+Singapore,SGP,2012,87,Bertelsmann Foundation Transformation Index,79.000,Bertelsmann BTI,-8.000
+Singapore,SGP,2012,87,Economist Intelligence Unit Country Ratings,88.000,EIU Country Ratings,1.000
+Singapore,SGP,2012,87,IMD World Competitiveness Yearbook,91.000,IMD World Competitiveness,4.000
+Singapore,SGP,2012,87,PERC Asia Risk Guide,87.000,PERC Asia Risk Guide,0.000
+Singapore,SGP,2012,87,PRS International Country Risk Guide,79.000,PRS ICRG,-8.000
+Singapore,SGP,2012,87,Global Insights Country Risk Ratings,83.000,S&P Global Insight,-4.000
+Singapore,SGP,2012,87,Transparency International Bribe Payers Survey,99.000,TI Bribe Payers Survey,12.000
+Singapore,SGP,2012,87,World Economic Forum EOS,88.000,WEF Executive Opinion Survey,1.000
+Singapore,SGP,2012,87,World Justice Project Rule of Law Index,84.000,WJP Rule of Law Index,-3.000
+Singapore,SGP,2013,86,Bertelsmann Foundation Transformation Index,75.000,Bertelsmann BTI,-11.000
+Singapore,SGP,2013,86,Economist Intelligence Unit Country Ratings,88.000,EIU Country Ratings,2.000
+Singapore,SGP,2013,86,IMD World Competitiveness Yearbook,87.000,IMD World Competitiveness,1.000
+Singapore,SGP,2013,86,PERC Asia Risk Guide,88.000,PERC Asia Risk Guide,2.000
+Singapore,SGP,2013,86,PRS International Country Risk Guide,79.000,PRS ICRG,-7.000
+Singapore,SGP,2013,86,Global Insights Country Risk Ratings,83.000,S&P Global Insight,-3.000
+Singapore,SGP,2013,86,Transparency International Bribe Payers Survey,99.000,TI Bribe Payers Survey,13.000
+Singapore,SGP,2013,86,World Economic Forum EOS,88.000,WEF Executive Opinion Survey,2.000
+Singapore,SGP,2013,86,World Justice Project Rule of Law Index,84.000,WJP Rule of Law Index,-2.000
+Singapore,SGP,2014,84,Bertelsmann Foundation Transformation Index,75.000,Bertelsmann BTI,-9.000
+Singapore,SGP,2014,84,Economist Intelligence Unit Country Ratings,88.000,EIU Country Ratings,4.000
+Singapore,SGP,2014,84,IMD World Competitiveness Yearbook,86.000,IMD World Competitiveness,2.000
+Singapore,SGP,2014,84,PERC Asia Risk Guide,86.000,PERC Asia Risk Guide,2.000
+Singapore,SGP,2014,84,PRS International Country Risk Guide,79.000,PRS ICRG,-5.000
+Singapore,SGP,2014,84,Global Insights Country Risk Ratings,83.000,S&P Global Insight,-1.000
+Singapore,SGP,2014,84,World Economic Forum EOS,90.000,WEF Executive Opinion Survey,6.000
+Singapore,SGP,2014,84,World Justice Project Rule of Law Index,84.000,WJP Rule of Law Index,0.000
+Singapore,SGP,2015,85,Bertelsmann Foundation Transformation Index,75.000,Bertelsmann BTI,-10.000
+Singapore,SGP,2015,85,Economist Intelligence Unit Country Ratings,88.000,EIU Country Ratings,3.000
+Singapore,SGP,2015,85,IMD World Competitiveness Yearbook,87.000,IMD World Competitiveness,2.000
+Singapore,SGP,2015,85,PERC Asia Risk Guide,84.000,PERC Asia Risk Guide,-1.000
+Singapore,SGP,2015,85,PRS International Country Risk Guide,79.000,PRS ICRG,-6.000
+Singapore,SGP,2015,85,Global Insights Country Risk Ratings,83.000,S&P Global Insight,-2.000
+Singapore,SGP,2015,85,World Economic Forum EOS,92.000,WEF Executive Opinion Survey,7.000
+Singapore,SGP,2015,85,World Justice Project Rule of Law Index,90.000,WJP Rule of Law Index,5.000
+Singapore,SGP,2016,84,Bertelsmann Foundation Transformation Index,73.000,Bertelsmann BTI,-11.000
+Singapore,SGP,2016,84,Economist Intelligence Unit Country Ratings,90.000,EIU Country Ratings,6.000
+Singapore,SGP,2016,84,IMD World Competitiveness Yearbook,91.000,IMD World Competitiveness,7.000
+Singapore,SGP,2016,84,PERC Asia Risk Guide,89.000,PERC Asia Risk Guide,5.000
+Singapore,SGP,2016,84,PRS International Country Risk Guide,76.000,PRS ICRG,-8.000
+Singapore,SGP,2016,84,Global Insights Country Risk Ratings,83.000,S&P Global Insight,-1.000
+Singapore,SGP,2016,84,World Economic Forum EOS,88.000,WEF Executive Opinion Survey,4.000
+Singapore,SGP,2016,84,World Justice Project Rule of Law Index,85.000,WJP Rule of Law Index,1.000
+Singapore,SGP,2017,84,Bertelsmann Foundation Transformation Index,73.000,Bertelsmann BTI,-11.000
+Singapore,SGP,2017,84,Economist Intelligence Unit Country Ratings,90.000,EIU Country Ratings,6.000
+Singapore,SGP,2017,84,IMD World Competitiveness Yearbook,90.000,IMD World Competitiveness,6.000
+Singapore,SGP,2017,84,PERC Asia Risk Guide,92.000,PERC Asia Risk Guide,8.000
+Singapore,SGP,2017,84,PRS International Country Risk Guide,79.000,PRS ICRG,-5.000
+Singapore,SGP,2017,84,Global Insights Country Risk Ratings,83.000,S&P Global Insight,-1.000
+Singapore,SGP,2017,84,Varieties of Democracy Project,77.000,V-Dem,-7.000
+Singapore,SGP,2017,84,World Economic Forum EOS,90.000,WEF Executive Opinion Survey,6.000
+Singapore,SGP,2017,84,World Justice Project Rule of Law Index,85.000,WJP Rule of Law Index,1.000
+Singapore,SGP,2018,85,Bertelsmann Foundation Transformation Index,73.000,Bertelsmann BTI,-12.000
+Singapore,SGP,2018,85,Economist Intelligence Unit Country Ratings,90.000,EIU Country Ratings,5.000
+Singapore,SGP,2018,85,IMD World Competitiveness Yearbook,90.000,IMD World Competitiveness,5.000
+Singapore,SGP,2018,85,PERC Asia Risk Guide,89.000,PERC Asia Risk Guide,4.000
+Singapore,SGP,2018,85,PRS International Country Risk Guide,85.000,PRS ICRG,0.000
+Singapore,SGP,2018,85,Global Insights Country Risk Ratings,83.000,S&P Global Insight,-2.000
+Singapore,SGP,2018,85,Varieties of Democracy Project,78.000,V-Dem,-7.000
+Singapore,SGP,2018,85,World Economic Forum EOS,90.000,WEF Executive Opinion Survey,5.000
+Singapore,SGP,2018,85,World Justice Project Rule of Law Index,85.000,WJP Rule of Law Index,0.000
+Singapore,SGP,2019,85,Bertelsmann Foundation Transformation Index,73.000,Bertelsmann BTI,-12.000
+Singapore,SGP,2019,85,Economist Intelligence Unit Country Ratings,90.000,EIU Country Ratings,5.000
+Singapore,SGP,2019,85,IMD World Competitiveness Yearbook,91.000,IMD World Competitiveness,6.000
+Singapore,SGP,2019,85,PERC Asia Risk Guide,89.000,PERC Asia Risk Guide,4.000
+Singapore,SGP,2019,85,PRS International Country Risk Guide,85.000,PRS ICRG,0.000
+Singapore,SGP,2019,85,Global Insights Country Risk Ratings,83.000,S&P Global Insight,-2.000
+Singapore,SGP,2019,85,Varieties of Democracy Project,77.000,V-Dem,-8.000
+Singapore,SGP,2019,85,World Economic Forum EOS,89.000,WEF Executive Opinion Survey,4.000
+Singapore,SGP,2019,85,World Justice Project Rule of Law Index,85.000,WJP Rule of Law Index,0.000
+Singapore,SGP,2020,85,Bertelsmann Foundation Transformation Index,73.000,Bertelsmann BTI,-12.000
+Singapore,SGP,2020,85,Economist Intelligence Unit Country Ratings,90.000,EIU Country Ratings,5.000
+Singapore,SGP,2020,85,IMD World Competitiveness Yearbook,91.000,IMD World Competitiveness,6.000
+Singapore,SGP,2020,85,PERC Asia Risk Guide,90.000,PERC Asia Risk Guide,5.000
+Singapore,SGP,2020,85,PRS International Country Risk Guide,85.000,PRS ICRG,0.000
+Singapore,SGP,2020,85,Global Insights Country Risk Ratings,83.000,S&P Global Insight,-2.000
+Singapore,SGP,2020,85,Varieties of Democracy Project,77.000,V-Dem,-8.000
+Singapore,SGP,2020,85,World Economic Forum EOS,89.000,WEF Executive Opinion Survey,4.000
+Singapore,SGP,2020,85,World Justice Project Rule of Law Index,85.000,WJP Rule of Law Index,0.000
+Singapore,SGP,2021,85,Bertelsmann Foundation Transformation Index,72.741,Bertelsmann BTI,-12.259
+Singapore,SGP,2021,85,Economist Intelligence Unit Country Ratings,89.674,EIU Country Ratings,4.674
+Singapore,SGP,2021,85,IMD World Competitiveness Yearbook,87.105,IMD World Competitiveness,2.105
+Singapore,SGP,2021,85,PERC Asia Risk Guide,90.771,PERC Asia Risk Guide,5.771
+Singapore,SGP,2021,85,PRS International Country Risk Guide,84.671,PRS ICRG,-0.329
+Singapore,SGP,2021,85,Global Insights Country Risk Ratings,83.256,S&P Global Insight,-1.744
+Singapore,SGP,2021,85,Varieties of Democracy Project,78.168,V-Dem,-6.832
+Singapore,SGP,2021,85,World Economic Forum EOS,90.624,WEF Executive Opinion Survey,5.624
+Singapore,SGP,2021,85,World Justice Project Rule of Law Index,84.088,WJP Rule of Law Index,-0.912
+Singapore,SGP,2022,83,Bertelsmann Foundation Transformation Index,73.000,Bertelsmann BTI,-10.000
+Singapore,SGP,2022,83,Economist Intelligence Unit Country Ratings,90.000,EIU Country Ratings,7.000
+Singapore,SGP,2022,83,IMD World Competitiveness Yearbook,82.000,IMD World Competitiveness,-1.000
+Singapore,SGP,2022,83,PERC Asia Risk Guide,90.000,PERC Asia Risk Guide,7.000
+Singapore,SGP,2022,83,PRS International Country Risk Guide,85.000,PRS ICRG,2.000
+Singapore,SGP,2022,83,Global Insights Country Risk Ratings,83.000,S&P Global Insight,0.000
+Singapore,SGP,2022,83,Varieties of Democracy Project,78.000,V-Dem,-5.000
+Singapore,SGP,2022,83,World Justice Project Rule of Law Index,83.000,WJP Rule of Law Index,0.000
+Singapore,SGP,2023,83,Bertelsmann Foundation Transformation Index,72.741,Bertelsmann BTI,-10.259
+Singapore,SGP,2023,83,Economist Intelligence Unit Country Ratings,89.674,EIU Country Ratings,6.674
+Singapore,SGP,2023,83,IMD World Competitiveness Yearbook,76.748,IMD World Competitiveness,-6.252
+Singapore,SGP,2023,83,PERC Asia Risk Guide,89.299,PERC Asia Risk Guide,6.299
+Singapore,SGP,2023,83,PRS International Country Risk Guide,83.278,PRS ICRG,0.278
+Singapore,SGP,2023,83,Global Insights Country Risk Ratings,83.256,S&P Global Insight,0.256
+Singapore,SGP,2023,83,Varieties of Democracy Project,78.168,V-Dem,-4.832
+Singapore,SGP,2023,83,World Economic Forum EOS,88.520,WEF Executive Opinion Survey,5.520
+Singapore,SGP,2023,83,World Justice Project Rule of Law Index,84.088,WJP Rule of Law Index,1.088
+Singapore,SGP,2024,84,Bertelsmann Foundation Transformation Index,77.216,Bertelsmann BTI,-6.784
+Singapore,SGP,2024,84,Economist Intelligence Unit Country Ratings,82.848,EIU Country Ratings,-1.152
+Singapore,SGP,2024,84,IMD World Competitiveness Yearbook,81.810,IMD World Competitiveness,-2.190
+Singapore,SGP,2024,84,PERC Asia Risk Guide,88.965,PERC Asia Risk Guide,4.965
+Singapore,SGP,2024,84,PRS International Country Risk Guide,78.154,PRS ICRG,-5.846
+Singapore,SGP,2024,84,Global Insights Country Risk Ratings,85.236,S&P Global Insight,1.236
+Singapore,SGP,2024,84,Varieties of Democracy Project,73.746,V-Dem,-10.254
+Singapore,SGP,2024,84,World Economic Forum EOS,100.000,WEF Executive Opinion Survey,16.000
+Singapore,SGP,2024,84,World Justice Project Rule of Law Index,84.427,WJP Rule of Law Index,0.427
+Singapore,SGP,2025,84,Bertelsmann Foundation Transformation Index,77.227,Bertelsmann BTI,-6.773
+Singapore,SGP,2025,84,Economist Intelligence Unit Country Ratings,82.839,EIU Country Ratings,-1.161
+Singapore,SGP,2025,84,IMD World Competitiveness Yearbook,90.846,IMD World Competitiveness,6.846
+Singapore,SGP,2025,84,PERC Asia Risk Guide,88.351,PERC Asia Risk Guide,4.351
+Singapore,SGP,2025,84,PRS International Country Risk Guide,78.146,PRS ICRG,-5.854
+Singapore,SGP,2025,84,Global Insights Country Risk Ratings,85.229,S&P Global Insight,1.229
+Singapore,SGP,2025,84,Varieties of Democracy Project,73.075,V-Dem,-10.925
+Singapore,SGP,2025,84,World Economic Forum EOS,99.166,WEF Executive Opinion Survey,15.166
+Singapore,SGP,2025,84,World Justice Project Rule of Law Index,85.291,WJP Rule of Law Index,1.291
+Thailand,THA,2012,37,Bertelsmann Foundation Transformation Index,45.000,Bertelsmann BTI,8.000
+Thailand,THA,2012,37,Economist Intelligence Unit Country Ratings,38.000,EIU Country Ratings,1.000
+Thailand,THA,2012,37,IMD World Competitiveness Yearbook,38.000,IMD World Competitiveness,1.000
+Thailand,THA,2012,37,PERC Asia Risk Guide,35.000,PERC Asia Risk Guide,-2.000
+Thailand,THA,2012,37,PRS International Country Risk Guide,31.000,PRS ICRG,-6.000
+Thailand,THA,2012,37,Global Insights Country Risk Ratings,42.000,S&P Global Insight,5.000
+Thailand,THA,2012,37,World Economic Forum EOS,35.000,WEF Executive Opinion Survey,-2.000
+Thailand,THA,2012,37,World Justice Project Rule of Law Index,33.000,WJP Rule of Law Index,-4.000
+Thailand,THA,2013,35,Bertelsmann Foundation Transformation Index,40.000,Bertelsmann BTI,5.000
+Thailand,THA,2013,35,Economist Intelligence Unit Country Ratings,38.000,EIU Country Ratings,3.000
+Thailand,THA,2013,35,IMD World Competitiveness Yearbook,36.000,IMD World Competitiveness,1.000
+Thailand,THA,2013,35,PERC Asia Risk Guide,39.000,PERC Asia Risk Guide,4.000
+Thailand,THA,2013,35,PRS International Country Risk Guide,31.000,PRS ICRG,-4.000
+Thailand,THA,2013,35,Global Insights Country Risk Ratings,32.000,S&P Global Insight,-3.000
+Thailand,THA,2013,35,World Economic Forum EOS,35.000,WEF Executive Opinion Survey,0.000
+Thailand,THA,2013,35,World Justice Project Rule of Law Index,33.000,WJP Rule of Law Index,-2.000
+Thailand,THA,2014,38,Bertelsmann Foundation Transformation Index,40.000,Bertelsmann BTI,2.000
+Thailand,THA,2014,38,Economist Intelligence Unit Country Ratings,38.000,EIU Country Ratings,0.000
+Thailand,THA,2014,38,IMD World Competitiveness Yearbook,33.000,IMD World Competitiveness,-5.000
+Thailand,THA,2014,38,PERC Asia Risk Guide,35.000,PERC Asia Risk Guide,-3.000
+Thailand,THA,2014,38,PRS International Country Risk Guide,31.000,PRS ICRG,-7.000
+Thailand,THA,2014,38,Global Insights Country Risk Ratings,42.000,S&P Global Insight,4.000
+Thailand,THA,2014,38,World Economic Forum EOS,39.000,WEF Executive Opinion Survey,1.000
+Thailand,THA,2014,38,World Justice Project Rule of Law Index,44.000,WJP Rule of Law Index,6.000
+Thailand,THA,2015,38,Bertelsmann Foundation Transformation Index,40.000,Bertelsmann BTI,2.000
+Thailand,THA,2015,38,Economist Intelligence Unit Country Ratings,38.000,EIU Country Ratings,0.000
+Thailand,THA,2015,38,IMD World Competitiveness Yearbook,38.000,IMD World Competitiveness,0.000
+Thailand,THA,2015,38,PERC Asia Risk Guide,42.000,PERC Asia Risk Guide,4.000
+Thailand,THA,2015,38,PRS International Country Risk Guide,31.000,PRS ICRG,-7.000
+Thailand,THA,2015,38,Global Insights Country Risk Ratings,42.000,S&P Global Insight,4.000
+Thailand,THA,2015,38,World Economic Forum EOS,43.000,WEF Executive Opinion Survey,5.000
+Thailand,THA,2015,38,World Justice Project Rule of Law Index,26.000,WJP Rule of Law Index,-12.000
+Thailand,THA,2016,35,Bertelsmann Foundation Transformation Index,40.000,Bertelsmann BTI,5.000
+Thailand,THA,2016,35,Economist Intelligence Unit Country Ratings,37.000,EIU Country Ratings,2.000
+Thailand,THA,2016,35,IMD World Competitiveness Yearbook,44.000,IMD World Competitiveness,9.000
+Thailand,THA,2016,35,PERC Asia Risk Guide,38.000,PERC Asia Risk Guide,3.000
+Thailand,THA,2016,35,PRS International Country Risk Guide,32.000,PRS ICRG,-3.000
+Thailand,THA,2016,35,Global Insights Country Risk Ratings,22.000,S&P Global Insight,-13.000
+Thailand,THA,2016,35,Varieties of Democracy Project,24.000,V-Dem,-11.000
+Thailand,THA,2016,35,World Economic Forum EOS,37.000,WEF Executive Opinion Survey,2.000
+Thailand,THA,2016,35,World Justice Project Rule of Law Index,37.000,WJP Rule of Law Index,2.000
+Thailand,THA,2017,37,Bertelsmann Foundation Transformation Index,37.000,Bertelsmann BTI,0.000
+Thailand,THA,2017,37,Economist Intelligence Unit Country Ratings,37.000,EIU Country Ratings,0.000
+Thailand,THA,2017,37,IMD World Competitiveness Yearbook,43.000,IMD World Competitiveness,6.000
+Thailand,THA,2017,37,PERC Asia Risk Guide,41.000,PERC Asia Risk Guide,4.000
+Thailand,THA,2017,37,PRS International Country Risk Guide,32.000,PRS ICRG,-5.000
+Thailand,THA,2017,37,Global Insights Country Risk Ratings,35.000,S&P Global Insight,-2.000
+Thailand,THA,2017,37,Varieties of Democracy Project,23.000,V-Dem,-14.000
+Thailand,THA,2017,37,World Economic Forum EOS,42.000,WEF Executive Opinion Survey,5.000
+Thailand,THA,2017,37,World Justice Project Rule of Law Index,40.000,WJP Rule of Law Index,3.000
+Thailand,THA,2018,36,Bertelsmann Foundation Transformation Index,37.000,Bertelsmann BTI,1.000
+Thailand,THA,2018,36,Economist Intelligence Unit Country Ratings,37.000,EIU Country Ratings,1.000
+Thailand,THA,2018,36,IMD World Competitiveness Yearbook,41.000,IMD World Competitiveness,5.000
+Thailand,THA,2018,36,PERC Asia Risk Guide,37.000,PERC Asia Risk Guide,1.000
+Thailand,THA,2018,36,PRS International Country Risk Guide,32.000,PRS ICRG,-4.000
+Thailand,THA,2018,36,Global Insights Country Risk Ratings,35.000,S&P Global Insight,-1.000
+Thailand,THA,2018,36,Varieties of Democracy Project,21.000,V-Dem,-15.000
+Thailand,THA,2018,36,World Economic Forum EOS,42.000,WEF Executive Opinion Survey,6.000
+Thailand,THA,2018,36,World Justice Project Rule of Law Index,40.000,WJP Rule of Law Index,4.000
+Thailand,THA,2019,36,Bertelsmann Foundation Transformation Index,37.000,Bertelsmann BTI,1.000
+Thailand,THA,2019,36,Economist Intelligence Unit Country Ratings,37.000,EIU Country Ratings,1.000
+Thailand,THA,2019,36,IMD World Competitiveness Yearbook,45.000,IMD World Competitiveness,9.000
+Thailand,THA,2019,36,PERC Asia Risk Guide,38.000,PERC Asia Risk Guide,2.000
+Thailand,THA,2019,36,PRS International Country Risk Guide,32.000,PRS ICRG,-4.000
+Thailand,THA,2019,36,Global Insights Country Risk Ratings,35.000,S&P Global Insight,-1.000
+Thailand,THA,2019,36,Varieties of Democracy Project,20.000,V-Dem,-16.000
+Thailand,THA,2019,36,World Economic Forum EOS,43.000,WEF Executive Opinion Survey,7.000
+Thailand,THA,2019,36,World Justice Project Rule of Law Index,38.000,WJP Rule of Law Index,2.000
+Thailand,THA,2020,36,Bertelsmann Foundation Transformation Index,37.000,Bertelsmann BTI,1.000
+Thailand,THA,2020,36,Economist Intelligence Unit Country Ratings,37.000,EIU Country Ratings,1.000
+Thailand,THA,2020,36,IMD World Competitiveness Yearbook,41.000,IMD World Competitiveness,5.000
+Thailand,THA,2020,36,PERC Asia Risk Guide,38.000,PERC Asia Risk Guide,2.000
+Thailand,THA,2020,36,PRS International Country Risk Guide,32.000,PRS ICRG,-4.000
+Thailand,THA,2020,36,Global Insights Country Risk Ratings,35.000,S&P Global Insight,-1.000
+Thailand,THA,2020,36,Varieties of Democracy Project,20.000,V-Dem,-16.000
+Thailand,THA,2020,36,World Economic Forum EOS,43.000,WEF Executive Opinion Survey,7.000
+Thailand,THA,2020,36,World Justice Project Rule of Law Index,38.000,WJP Rule of Law Index,2.000
+Thailand,THA,2021,35,Bertelsmann Foundation Transformation Index,36.835,Bertelsmann BTI,1.835
+Thailand,THA,2021,35,Economist Intelligence Unit Country Ratings,37.263,EIU Country Ratings,2.263
+Thailand,THA,2021,35,IMD World Competitiveness Yearbook,38.912,IMD World Competitiveness,3.912
+Thailand,THA,2021,35,PERC Asia Risk Guide,35.712,PERC Asia Risk Guide,0.712
+Thailand,THA,2021,35,PRS International Country Risk Guide,32.419,PRS ICRG,-2.581
+Thailand,THA,2021,35,Global Insights Country Risk Ratings,34.503,S&P Global Insight,-0.497
+Thailand,THA,2021,35,Varieties of Democracy Project,26.083,V-Dem,-8.917
+Thailand,THA,2021,35,World Economic Forum EOS,41.522,WEF Executive Opinion Survey,6.522
+Thailand,THA,2021,35,World Justice Project Rule of Law Index,34.683,WJP Rule of Law Index,-0.317
+Thailand,THA,2022,36,Bertelsmann Foundation Transformation Index,37.000,Bertelsmann BTI,1.000
+Thailand,THA,2022,36,Economist Intelligence Unit Country Ratings,37.000,EIU Country Ratings,1.000
+Thailand,THA,2022,36,IMD World Competitiveness Yearbook,43.000,IMD World Competitiveness,7.000
+Thailand,THA,2022,36,PERC Asia Risk Guide,35.000,PERC Asia Risk Guide,-1.000
+Thailand,THA,2022,36,PRS International Country Risk Guide,32.000,PRS ICRG,-4.000
+Thailand,THA,2022,36,Global Insights Country Risk Ratings,35.000,S&P Global Insight,-1.000
+Thailand,THA,2022,36,Varieties of Democracy Project,26.000,V-Dem,-10.000
+Thailand,THA,2022,36,World Economic Forum EOS,45.000,WEF Executive Opinion Survey,9.000
+Thailand,THA,2022,36,World Justice Project Rule of Law Index,34.000,WJP Rule of Law Index,-2.000
+Thailand,THA,2023,35,Bertelsmann Foundation Transformation Index,32.846,Bertelsmann BTI,-2.154
+Thailand,THA,2023,35,Economist Intelligence Unit Country Ratings,37.263,EIU Country Ratings,2.263
+Thailand,THA,2023,35,IMD World Competitiveness Yearbook,42.764,IMD World Competitiveness,7.764
+Thailand,THA,2023,35,PERC Asia Risk Guide,37.478,PERC Asia Risk Guide,2.478
+Thailand,THA,2023,35,PRS International Country Risk Guide,32.419,PRS ICRG,-2.581
+Thailand,THA,2023,35,Global Insights Country Risk Ratings,34.503,S&P Global Insight,-0.497
+Thailand,THA,2023,35,Varieties of Democracy Project,26.083,V-Dem,-8.917
+Thailand,THA,2023,35,World Economic Forum EOS,36.437,WEF Executive Opinion Survey,1.437
+Thailand,THA,2023,35,World Justice Project Rule of Law Index,32.886,WJP Rule of Law Index,-2.114
+Thailand,THA,2024,34,Bertelsmann Foundation Transformation Index,34.236,Bertelsmann BTI,0.236
+Thailand,THA,2024,34,Economist Intelligence Unit Country Ratings,34.521,EIU Country Ratings,0.521
+Thailand,THA,2024,34,IMD World Competitiveness Yearbook,35.983,IMD World Competitiveness,1.983
+Thailand,THA,2024,34,PERC Asia Risk Guide,41.286,PERC Asia Risk Guide,7.286
+Thailand,THA,2024,34,PRS International Country Risk Guide,32.781,PRS ICRG,-1.219
+Thailand,THA,2024,34,Global Insights Country Risk Ratings,32.268,S&P Global Insight,-1.732
+Thailand,THA,2024,34,Varieties of Democracy Project,28.573,V-Dem,-5.427
+Thailand,THA,2024,34,World Economic Forum EOS,33.864,WEF Executive Opinion Survey,-0.136
+Thailand,THA,2024,34,World Justice Project Rule of Law Index,34.062,WJP Rule of Law Index,0.062
+Thailand,THA,2025,33,Bertelsmann Foundation Transformation Index,29.943,Bertelsmann BTI,-3.057
+Thailand,THA,2025,33,Economist Intelligence Unit Country Ratings,34.494,EIU Country Ratings,1.494
+Thailand,THA,2025,33,IMD World Competitiveness Yearbook,26.090,IMD World Competitiveness,-6.910
+Thailand,THA,2025,33,PERC Asia Risk Guide,44.795,PERC Asia Risk Guide,11.795
+Thailand,THA,2025,33,PRS International Country Risk Guide,32.759,PRS ICRG,-0.241
+Thailand,THA,2025,33,Global Insights Country Risk Ratings,32.215,S&P Global Insight,-0.785
+Thailand,THA,2025,33,Varieties of Democracy Project,29.946,V-Dem,-3.054
+Thailand,THA,2025,33,World Economic Forum EOS,35.462,WEF Executive Opinion Survey,2.462
+Thailand,THA,2025,33,World Justice Project Rule of Law Index,32.306,WJP Rule of Law Index,-0.694
+Timor-Leste,TLS,2012,33,Global Insights Country Risk Ratings,32.000,S&P Global Insight,-1.000
+Timor-Leste,TLS,2012,33,World Economic Forum EOS,43.000,WEF Executive Opinion Survey,10.000
+Timor-Leste,TLS,2012,33,World Bank CPIA,23.000,World Bank CPIA,-10.000
+Timor-Leste,TLS,2013,30,Global Insights Country Risk Ratings,32.000,S&P Global Insight,2.000
+Timor-Leste,TLS,2013,30,World Economic Forum EOS,34.000,WEF Executive Opinion Survey,4.000
+Timor-Leste,TLS,2013,30,World Bank CPIA,23.000,World Bank CPIA,-7.000
+Timor-Leste,TLS,2014,28,Global Insights Country Risk Ratings,22.000,S&P Global Insight,-6.000
+Timor-Leste,TLS,2014,28,World Economic Forum EOS,38.000,WEF Executive Opinion Survey,10.000
+Timor-Leste,TLS,2014,28,World Bank CPIA,23.000,World Bank CPIA,-5.000
+Timor-Leste,TLS,2015,28,Global Insights Country Risk Ratings,22.000,S&P Global Insight,-6.000
+Timor-Leste,TLS,2015,28,World Economic Forum EOS,38.000,WEF Executive Opinion Survey,10.000
+Timor-Leste,TLS,2015,28,World Bank CPIA,23.000,World Bank CPIA,-5.000
+Timor-Leste,TLS,2016,35,Global Insights Country Risk Ratings,34.000,S&P Global Insight,-1.000
+Timor-Leste,TLS,2016,35,Varieties of Democracy Project,45.000,V-Dem,10.000
+Timor-Leste,TLS,2016,35,World Bank CPIA,24.000,World Bank CPIA,-11.000
+Timor-Leste,TLS,2017,38,Global Insights Country Risk Ratings,35.000,S&P Global Insight,-3.000
+Timor-Leste,TLS,2017,38,Varieties of Democracy Project,52.000,V-Dem,14.000
+Timor-Leste,TLS,2017,38,World Bank CPIA,27.000,World Bank CPIA,-11.000
+Timor-Leste,TLS,2018,35,Global Insights Country Risk Ratings,35.000,S&P Global Insight,0.000
+Timor-Leste,TLS,2018,35,Varieties of Democracy Project,43.000,V-Dem,8.000
+Timor-Leste,TLS,2018,35,World Bank CPIA,27.000,World Bank CPIA,-8.000
+Timor-Leste,TLS,2019,38,Bertelsmann Foundation Transformation Index,45.000,Bertelsmann BTI,7.000
+Timor-Leste,TLS,2019,38,Global Insights Country Risk Ratings,35.000,S&P Global Insight,-3.000
+Timor-Leste,TLS,2019,38,Varieties of Democracy Project,46.000,V-Dem,8.000
+Timor-Leste,TLS,2019,38,World Bank CPIA,27.000,World Bank CPIA,-11.000
+Timor-Leste,TLS,2020,40,Bertelsmann Foundation Transformation Index,45.000,Bertelsmann BTI,5.000
+Timor-Leste,TLS,2020,40,Global Insights Country Risk Ratings,35.000,S&P Global Insight,-5.000
+Timor-Leste,TLS,2020,40,Varieties of Democracy Project,46.000,V-Dem,6.000
+Timor-Leste,TLS,2020,40,World Bank CPIA,35.000,World Bank CPIA,-5.000
+Timor-Leste,TLS,2021,41,Bertelsmann Foundation Transformation Index,40.825,Bertelsmann BTI,-0.175
+Timor-Leste,TLS,2021,41,Global Insights Country Risk Ratings,34.503,S&P Global Insight,-6.497
+Timor-Leste,TLS,2021,41,Varieties of Democracy Project,52.849,V-Dem,11.849
+Timor-Leste,TLS,2021,41,World Bank CPIA,35.112,World Bank CPIA,-5.888
+Timor-Leste,TLS,2022,42,Bertelsmann Foundation Transformation Index,41.000,Bertelsmann BTI,-1.000
+Timor-Leste,TLS,2022,42,Global Insights Country Risk Ratings,35.000,S&P Global Insight,-7.000
+Timor-Leste,TLS,2022,42,Varieties of Democracy Project,59.000,V-Dem,17.000
+Timor-Leste,TLS,2022,42,World Bank CPIA,35.000,World Bank CPIA,-7.000
+Timor-Leste,TLS,2023,43,Bertelsmann Foundation Transformation Index,40.825,Bertelsmann BTI,-2.175
+Timor-Leste,TLS,2023,43,Global Insights Country Risk Ratings,34.503,S&P Global Insight,-8.497
+Timor-Leste,TLS,2023,43,Varieties of Democracy Project,60.083,V-Dem,17.083
+Timor-Leste,TLS,2023,43,World Bank CPIA,35.112,World Bank CPIA,-7.888
+Timor-Leste,TLS,2024,44,Bertelsmann Foundation Transformation Index,42.832,Bertelsmann BTI,-1.168
+Timor-Leste,TLS,2024,44,Global Insights Country Risk Ratings,32.268,S&P Global Insight,-11.732
+Timor-Leste,TLS,2024,44,Varieties of Democracy Project,60.057,V-Dem,16.057
+Timor-Leste,TLS,2024,44,World Bank CPIA,39.172,World Bank CPIA,-4.828
+Timor-Leste,TLS,2025,44,Bertelsmann Foundation Transformation Index,42.839,Bertelsmann BTI,-1.161
+Timor-Leste,TLS,2025,44,Global Insights Country Risk Ratings,32.215,S&P Global Insight,-11.785
+Timor-Leste,TLS,2025,44,Varieties of Democracy Project,60.068,V-Dem,16.068
+Timor-Leste,TLS,2025,44,World Bank CPIA,39.177,World Bank CPIA,-4.823
+Vietnam,VNM,2012,31,Bertelsmann Foundation Transformation Index,28.000,Bertelsmann BTI,-3.000
+Vietnam,VNM,2012,31,Economist Intelligence Unit Country Ratings,21.000,EIU Country Ratings,-10.000
+Vietnam,VNM,2012,31,PERC Asia Risk Guide,33.000,PERC Asia Risk Guide,2.000
+Vietnam,VNM,2012,31,PRS International Country Risk Guide,41.000,PRS ICRG,10.000
+Vietnam,VNM,2012,31,Global Insights Country Risk Ratings,22.000,S&P Global Insight,-9.000
+Vietnam,VNM,2012,31,World Economic Forum EOS,32.000,WEF Executive Opinion Survey,1.000
+Vietnam,VNM,2012,31,World Justice Project Rule of Law Index,35.000,WJP Rule of Law Index,4.000
+Vietnam,VNM,2012,31,World Bank CPIA,35.000,World Bank CPIA,4.000
+Vietnam,VNM,2013,31,Bertelsmann Foundation Transformation Index,28.000,Bertelsmann BTI,-3.000
+Vietnam,VNM,2013,31,Economist Intelligence Unit Country Ratings,21.000,EIU Country Ratings,-10.000
+Vietnam,VNM,2013,31,PERC Asia Risk Guide,33.000,PERC Asia Risk Guide,2.000
+Vietnam,VNM,2013,31,PRS International Country Risk Guide,41.000,PRS ICRG,10.000
+Vietnam,VNM,2013,31,Global Insights Country Risk Ratings,22.000,S&P Global Insight,-9.000
+Vietnam,VNM,2013,31,World Economic Forum EOS,36.000,WEF Executive Opinion Survey,5.000
+Vietnam,VNM,2013,31,World Justice Project Rule of Law Index,35.000,WJP Rule of Law Index,4.000
+Vietnam,VNM,2013,31,World Bank CPIA,35.000,World Bank CPIA,4.000
+Vietnam,VNM,2014,31,Bertelsmann Foundation Transformation Index,28.000,Bertelsmann BTI,-3.000
+Vietnam,VNM,2014,31,Economist Intelligence Unit Country Ratings,21.000,EIU Country Ratings,-10.000
+Vietnam,VNM,2014,31,PERC Asia Risk Guide,32.000,PERC Asia Risk Guide,1.000
+Vietnam,VNM,2014,31,PRS International Country Risk Guide,41.000,PRS ICRG,10.000
+Vietnam,VNM,2014,31,Global Insights Country Risk Ratings,22.000,S&P Global Insight,-9.000
+Vietnam,VNM,2014,31,World Economic Forum EOS,35.000,WEF Executive Opinion Survey,4.000
+Vietnam,VNM,2014,31,World Justice Project Rule of Law Index,36.000,WJP Rule of Law Index,5.000
+Vietnam,VNM,2014,31,World Bank CPIA,35.000,World Bank CPIA,4.000
+Vietnam,VNM,2015,31,Bertelsmann Foundation Transformation Index,28.000,Bertelsmann BTI,-3.000
+Vietnam,VNM,2015,31,Economist Intelligence Unit Country Ratings,21.000,EIU Country Ratings,-10.000
+Vietnam,VNM,2015,31,PERC Asia Risk Guide,31.000,PERC Asia Risk Guide,0.000
+Vietnam,VNM,2015,31,PRS International Country Risk Guide,41.000,PRS ICRG,10.000
+Vietnam,VNM,2015,31,Global Insights Country Risk Ratings,22.000,S&P Global Insight,-9.000
+Vietnam,VNM,2015,31,World Economic Forum EOS,37.000,WEF Executive Opinion Survey,6.000
+Vietnam,VNM,2015,31,World Justice Project Rule of Law Index,36.000,WJP Rule of Law Index,5.000
+Vietnam,VNM,2015,31,World Bank CPIA,35.000,World Bank CPIA,4.000
+Vietnam,VNM,2016,33,Bertelsmann Foundation Transformation Index,28.000,Bertelsmann BTI,-5.000
+Vietnam,VNM,2016,33,Economist Intelligence Unit Country Ratings,19.000,EIU Country Ratings,-14.000
+Vietnam,VNM,2016,33,PERC Asia Risk Guide,35.000,PERC Asia Risk Guide,2.000
+Vietnam,VNM,2016,33,PRS International Country Risk Guide,41.000,PRS ICRG,8.000
+Vietnam,VNM,2016,33,Global Insights Country Risk Ratings,34.000,S&P Global Insight,1.000
+Vietnam,VNM,2016,33,World Economic Forum EOS,34.000,WEF Executive Opinion Survey,1.000
+Vietnam,VNM,2016,33,World Justice Project Rule of Law Index,40.000,WJP Rule of Law Index,7.000
+Vietnam,VNM,2016,33,World Bank CPIA,35.000,World Bank CPIA,2.000
+Vietnam,VNM,2017,35,Bertelsmann Foundation Transformation Index,29.000,Bertelsmann BTI,-6.000
+Vietnam,VNM,2017,35,Economist Intelligence Unit Country Ratings,20.000,EIU Country Ratings,-15.000
+Vietnam,VNM,2017,35,PERC Asia Risk Guide,37.000,PERC Asia Risk Guide,2.000
+Vietnam,VNM,2017,35,PRS International Country Risk Guide,38.000,PRS ICRG,3.000
+Vietnam,VNM,2017,35,Global Insights Country Risk Ratings,35.000,S&P Global Insight,0.000
+Vietnam,VNM,2017,35,Varieties of Democracy Project,47.000,V-Dem,12.000
+Vietnam,VNM,2017,35,World Economic Forum EOS,35.000,WEF Executive Opinion Survey,0.000
+Vietnam,VNM,2017,35,World Justice Project Rule of Law Index,37.000,WJP Rule of Law Index,2.000
+Vietnam,VNM,2018,33,Bertelsmann Foundation Transformation Index,29.000,Bertelsmann BTI,-4.000
+Vietnam,VNM,2018,33,Economist Intelligence Unit Country Ratings,20.000,EIU Country Ratings,-13.000
+Vietnam,VNM,2018,33,PERC Asia Risk Guide,30.000,PERC Asia Risk Guide,-3.000
+Vietnam,VNM,2018,33,PRS International Country Risk Guide,36.000,PRS ICRG,3.000
+Vietnam,VNM,2018,33,Global Insights Country Risk Ratings,35.000,S&P Global Insight,2.000
+Vietnam,VNM,2018,33,Varieties of Democracy Project,48.000,V-Dem,15.000
+Vietnam,VNM,2018,33,World Economic Forum EOS,32.000,WEF Executive Opinion Survey,-1.000
+Vietnam,VNM,2018,33,World Justice Project Rule of Law Index,37.000,WJP Rule of Law Index,4.000
+Vietnam,VNM,2019,37,Bertelsmann Foundation Transformation Index,37.000,Bertelsmann BTI,0.000
+Vietnam,VNM,2019,37,Economist Intelligence Unit Country Ratings,20.000,EIU Country Ratings,-17.000
+Vietnam,VNM,2019,37,PERC Asia Risk Guide,37.000,PERC Asia Risk Guide,0.000
+Vietnam,VNM,2019,37,PRS International Country Risk Guide,41.000,PRS ICRG,4.000
+Vietnam,VNM,2019,37,Global Insights Country Risk Ratings,47.000,S&P Global Insight,10.000
+Vietnam,VNM,2019,37,Varieties of Democracy Project,42.000,V-Dem,5.000
+Vietnam,VNM,2019,37,World Economic Forum EOS,40.000,WEF Executive Opinion Survey,3.000
+Vietnam,VNM,2019,37,World Justice Project Rule of Law Index,34.000,WJP Rule of Law Index,-3.000
+Vietnam,VNM,2020,36,Bertelsmann Foundation Transformation Index,37.000,Bertelsmann BTI,1.000
+Vietnam,VNM,2020,36,Economist Intelligence Unit Country Ratings,20.000,EIU Country Ratings,-16.000
+Vietnam,VNM,2020,36,PERC Asia Risk Guide,37.000,PERC Asia Risk Guide,1.000
+Vietnam,VNM,2020,36,PRS International Country Risk Guide,41.000,PRS ICRG,5.000
+Vietnam,VNM,2020,36,Global Insights Country Risk Ratings,47.000,S&P Global Insight,11.000
+Vietnam,VNM,2020,36,Varieties of Democracy Project,32.000,V-Dem,-4.000
+Vietnam,VNM,2020,36,World Economic Forum EOS,40.000,WEF Executive Opinion Survey,4.000
+Vietnam,VNM,2020,36,World Justice Project Rule of Law Index,36.000,WJP Rule of Law Index,0.000
+Vietnam,VNM,2021,39,Bertelsmann Foundation Transformation Index,36.835,Bertelsmann BTI,-2.165
+Vietnam,VNM,2021,39,Economist Intelligence Unit Country Ratings,37.263,EIU Country Ratings,-1.737
+Vietnam,VNM,2021,39,PERC Asia Risk Guide,38.460,PERC Asia Risk Guide,-0.540
+Vietnam,VNM,2021,39,PRS International Country Risk Guide,41.127,PRS ICRG,2.127
+Vietnam,VNM,2021,39,Global Insights Country Risk Ratings,46.737,S&P Global Insight,7.737
+Vietnam,VNM,2021,39,Varieties of Democracy Project,39.104,V-Dem,0.104
+Vietnam,VNM,2021,39,World Economic Forum EOS,38.717,WEF Executive Opinion Survey,-0.283
+Vietnam,VNM,2021,39,World Justice Project Rule of Law Index,34.683,WJP Rule of Law Index,-4.317
+Vietnam,VNM,2022,42,Bertelsmann Foundation Transformation Index,37.000,Bertelsmann BTI,-5.000
+Vietnam,VNM,2022,42,Economist Intelligence Unit Country Ratings,37.000,EIU Country Ratings,-5.000
+Vietnam,VNM,2022,42,PERC Asia Risk Guide,39.000,PERC Asia Risk Guide,-3.000
+Vietnam,VNM,2022,42,PRS International Country Risk Guide,41.000,PRS ICRG,-1.000
+Vietnam,VNM,2022,42,Global Insights Country Risk Ratings,47.000,S&P Global Insight,5.000
+Vietnam,VNM,2022,42,Varieties of Democracy Project,44.000,V-Dem,2.000
+Vietnam,VNM,2022,42,World Economic Forum EOS,55.000,WEF Executive Opinion Survey,13.000
+Vietnam,VNM,2022,42,World Justice Project Rule of Law Index,36.000,WJP Rule of Law Index,-6.000
+Vietnam,VNM,2023,41,Bertelsmann Foundation Transformation Index,36.835,Bertelsmann BTI,-4.165
+Vietnam,VNM,2023,41,Economist Intelligence Unit Country Ratings,37.263,EIU Country Ratings,-3.737
+Vietnam,VNM,2023,41,PERC Asia Risk Guide,37.086,PERC Asia Risk Guide,-3.914
+Vietnam,VNM,2023,41,PRS International Country Risk Guide,36.773,PRS ICRG,-4.227
+Vietnam,VNM,2023,41,Global Insights Country Risk Ratings,46.737,S&P Global Insight,5.737
+Vietnam,VNM,2023,41,Varieties of Democracy Project,47.062,V-Dem,6.062
+Vietnam,VNM,2023,41,World Economic Forum EOS,50.992,WEF Executive Opinion Survey,9.992
+Vietnam,VNM,2023,41,World Justice Project Rule of Law Index,35.581,WJP Rule of Law Index,-5.419
+Vietnam,VNM,2024,40,Bertelsmann Foundation Transformation Index,38.534,Bertelsmann BTI,-1.466
+Vietnam,VNM,2024,40,Economist Intelligence Unit Country Ratings,34.521,EIU Country Ratings,-5.479
+Vietnam,VNM,2024,40,PERC Asia Risk Guide,34.955,PERC Asia Risk Guide,-5.045
+Vietnam,VNM,2024,40,PRS International Country Risk Guide,32.781,PRS ICRG,-7.219
+Vietnam,VNM,2024,40,Global Insights Country Risk Ratings,45.560,S&P Global Insight,5.560
+Vietnam,VNM,2024,40,Varieties of Democracy Project,42.262,V-Dem,2.262
+Vietnam,VNM,2024,40,World Economic Forum EOS,53.154,WEF Executive Opinion Survey,13.154
+Vietnam,VNM,2024,40,World Justice Project Rule of Law Index,35.799,WJP Rule of Law Index,-4.201
+Vietnam,VNM,2025,41,Bertelsmann Foundation Transformation Index,38.540,Bertelsmann BTI,-2.460
+Vietnam,VNM,2025,41,Economist Intelligence Unit Country Ratings,34.494,EIU Country Ratings,-6.506
+Vietnam,VNM,2025,41,PERC Asia Risk Guide,32.321,PERC Asia Risk Guide,-8.679
+Vietnam,VNM,2025,41,PRS International Country Risk Guide,38.750,PRS ICRG,-2.250
+Vietnam,VNM,2025,41,Global Insights Country Risk Ratings,45.518,S&P Global Insight,4.518
+Vietnam,VNM,2025,41,Varieties of Democracy Project,41.584,V-Dem,0.584
+Vietnam,VNM,2025,41,World Economic Forum EOS,56.154,WEF Executive Opinion Survey,15.154
+Vietnam,VNM,2025,41,World Justice Project Rule of Law Index,36.649,WJP Rule of Law Index,-4.351

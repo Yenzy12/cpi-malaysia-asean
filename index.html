@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Malaysia's Fight Against Corruption Compared with ASEAN (2012-2025)</title>
+<meta name="description" content="Interactive data story: Malaysia's Corruption Perceptions Index (CPI) score 2012-2025 compared with ASEAN. DSC651 group project.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<canvas id="stage" aria-hidden="true"></canvas>
+<div class="veil" aria-hidden="true"></div>
+<div id="tip3d" role="status" aria-live="polite"></div>
+<div class="cursor" aria-hidden="true"><span class="ring"></span><span class="lbl">Drag</span></div>
+
+<!-- ============================== CHROME ============================== -->
+<header class="top" data-ui>
+  <a class="logo" href="#cover" data-go="cover" aria-label="Back to the cover">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 37 20 20 37 3 20z"/><path d="M20 11 29 20 20 29 11 20z"/><path class="fill" d="M20 16.5 23.5 20 20 23.5 16.5 20z"/></svg>
+  </a>
+  <div class="top-title"><b>Malaysia vs ASEAN</b><span>Corruption Perceptions Index, 2012–2025</span></div>
+  <button class="navbtn" type="button" aria-expanded="false" aria-controls="menu">
+    <span class="bars"><i></i><i></i><i></i></span><span class="t">Pages</span>
+  </button>
+</header>
+
+<nav class="menu" id="menu" aria-label="Pages" data-ui>
+  <div class="menu-in">
+    <span class="menu-k">Pages</span>
+    <ol id="menu-list"></ol>
+    <p class="menu-note">Use the mouse wheel, ← → / ↑ ↓ keys, or swipe to turn the pages.</p>
+  </div>
+</nav>
+
+<aside class="rail" aria-label="Page position" data-ui>
+  <span class="rail-n"><b id="rail-cur">01</b><i>/</i><span id="rail-tot">09</span></span>
+  <div class="rail-track" id="rail-track"></div>
+</aside>
+
+<footer class="foot" data-ui>
+  <div class="foot-l">DSC651 Data Representation &amp; Reporting · Group Project<br><span>Data: Transparency International, CPI 2025</span></div>
+  <div class="foot-r">
+    <span class="foot-hint" id="foot-hint">Scroll</span>
+    <button type="button" class="pg prev" data-step="-1" aria-label="Previous page">←</button>
+    <button type="button" class="pg next" data-step="1" aria-label="Next page">→</button>
+  </div>
+</footer>
+
+<main class="deck" id="deck">
+
+<!-- ============================== 00 COVER ============================== -->
+<section class="page cover" id="cover" data-mode="hero" data-title="Cover">
+  <div class="page-in">
+    <div class="cover-grid">
+      <h1 class="cover-h a" style="--d:.25s"><span class="l1">Malaysia's Fight</span><span class="l2">Against Corruption</span></h1>
+      <span class="cover-sub a" style="--d:.45s">Compared with ASEAN, 2012–2025</span>
+      <div class="cover-cue a" style="--d:.65s"><i></i><div><b>Scroll or press the arrow keys</b><span>to go through the four questions</span></div></div>
+      <p class="cover-lede a" style="--d:.75s">Fourteen years of Corruption Perceptions Index scores for the eleven ASEAN member states. Where does Malaysia stand, has it moved, who judges it most harshly, and which neighbours have pulled ahead or fallen behind?</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 01 WHAT IS THE CPI ============================== -->
+<section class="page basics" id="basics" data-mode="q1" data-title="What is the CPI?">
+  <div class="page-in"><div class="b-grid"><div class="b-left">
+    <div class="intro" data-ui>
+      <h2 class="a" style="--d:.18s">What is the CPI, in 30 seconds.</h2>
+    </div>
+    <div class="basics-grid" data-ui>
+      <div class="bcard a" style="--d:.3s"><span class="bn">1</span><h3>A score from 0 to 100</h3><p>Every year, Transparency International gives each country a <b>Corruption Perceptions Index (CPI)</b> score. <b>0 = very corrupt, 100 = very clean.</b> A higher score is better.</p></div>
+      <div class="bcard a" style="--d:.4s"><span class="bn">2</span><h3>Based on expert opinion</h3><p>It is not a count of court cases. It averages <b>surveys of experts and business people</b> about how corrupt the public sector seems. Malaysia's 2025 score uses <span class="num" data-s="mys_sources_2025"></span> surveys.</p></div>
+      <div class="bcard a" style="--d:.5s"><span class="bn">3</span><h3>How to read our charts</h3><p class="keys"><span><i style="background:#c98d16"></i><b>Gold</b> = Malaysia</span><span><i style="background:#169c92"></i><b>Teal</b> = improved / the country you compare</span><span><i style="background:#a47ff2"></i><b>Violet</b> = got worse</span><span><i style="background:#80697a"></i><b>Grey</b> = other countries</span></p></div>
+    </div></div>
+    <div class="cpanel scale-card a" style="--d:.45s" data-ui>
+      <div class="cv" data-tab="The scale">
+        <header><h3>Malaysia scores <span data-s="mys_2025"></span>: just above halfway, and above the ASEAN and world averages</h3><p class="howto"><span>How to read</span>The bar runs from <b>0 (very corrupt, dark)</b> to <b>100 (very clean, light)</b>. Each marker is a 2025 score.</p></header>
+        <div class="plot" data-chart="intro_scale" role="img" aria-label="Scale from 0 to 100 showing Malaysia, ASEAN average, world average, Singapore and Myanmar"></div>
+        <footer><span>Use the → button, the mouse wheel or the arrow keys to go to the next page.</span><span>Source: TI CPI 2025</span></footer>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<!-- ============================== 02 SKYLINE ============================== -->
+<section class="page skyline" id="skyline" data-mode="explore" data-title="The scores in 3D">
+  <div class="page-in">
+    <div class="sk-left" data-ui>
+      <h2 class="a" style="--d:.2s">Eleven ribbons.<br>One in gold.</h2>
+      <p class="a" style="--d:.3s">Each ribbon follows one country from 2012 to 2025. The higher it runs, the cleaner the score (0 = highly corrupt, 100 = very clean). The lines from 0 to 100 line up with the gold ribbon, or with the country you pick. A gap means no score was published. Drag to rotate, or pick a country to see its score for each year.</p>
+      <div class="kpis a" style="--d:.4s">
+        <div class="kpi red"><span class="lbl">Malaysia 2025</span><span class="val"><span data-count="mys_2025">0</span><small>/100</small></span><span class="sub">from <span data-s="mys_2012"></span> in 2012</span></div>
+        <div class="kpi"><span class="lbl">Change since 2012</span><span class="val"><span data-count="mys_change" data-sign="1">0</span><small>pts</small></span><span class="sub">not statistically significant</span></div>
+        <div class="kpi"><span class="lbl">Rank in ASEAN</span><span class="val"><span data-count="mys_asean_rank_2025">0</span><small>of <span data-s="asean_n_2025"></span></small></span><span class="sub">after Singapore and Brunei</span></div>
+        <div class="kpi"><span class="lbl">Global rank</span><span class="val"><span data-count="mys_rank_2025">0</span><small>of <span data-s="n_countries_2025"></span></small></span><span class="sub">same as 2012 (<span data-s="mys_rank_2012"></span>)</span></div>
+      </div>
+    </div>
+    <div class="sk-view a" style="--d:.2s" role="img" aria-label="3D chart: one ribbon per ASEAN country from 2012 to 2025, height shows the CPI score"></div>
+    <aside class="scene-panel a" style="--d:.35s" aria-label="3D ribbon controls" data-ui>
+      <div class="sp-head">
+        <div><span class="sp-title">Explore the ribbons</span><span class="sp-sub">Ranked by 2025 score</span></div>
+        <div class="sp-tools">
+          <button type="button" data-cmd="out" title="Zoom out" aria-label="Zoom out">−</button>
+          <button type="button" data-cmd="in" title="Zoom in" aria-label="Zoom in">+</button>
+          <button type="button" data-cmd="auto" id="sp-auto" title="Pause / play rotation" aria-label="Pause or play rotation">❚❚</button>
+          <button type="button" data-cmd="reset" title="Reset view" aria-label="Reset view">⟲</button>
+        </div>
+      </div>
+      <div class="sp-countries" id="sp-countries" role="group" aria-label="Focus a country"></div>
+      <div class="sp-info" id="sp-info"></div>
+      <div class="sp-hint"><span>Drag to rotate</span><span>Click to focus</span><span>Hover to read</span></div>
+    </aside>
+  </div>
+</section>
+
+<!-- ============================== 02 Q1 ============================== -->
+<section class="page q" id="q1" data-mode="q1" data-title="Malaysia's trend">
+  <div class="page-in"><div class="q-grid">
+    <div class="q-left" data-ui>
+      <span class="qno a" style="--d:.05s">Question one</span>
+      <h2 class="a" style="--d:.18s">How has Malaysia's CPI score changed from 2012 to 2025?</h2>
+      <p class="answer a" style="--d:.3s"><b>Hardly at all.</b> Malaysia scored <b><span data-s="mys_2012"></span></b> in 2012 and <b><span data-s="mys_2025"></span></b> in 2025, a small rise of <span data-s="mys_change"></span> points. In between it went up and down, but always stayed between <span data-s="mys_low"></span> and <span data-s="mys_peak"></span>.</p>
+      <div class="qstats a" style="--d:.4s">
+        <div><b data-s="mys_peak"></b><span>peak, <span data-s="mys_peak_year"></span></span></div>
+        <div><b data-s="mys_low"></b><span>low, in 2017, 2018 and 2022</span></div>
+        <div><b data-s="mys_mean_2012_2025"></b><span>14-year average</span></div>
+      </div>
+      <div class="ntabs a" style="--d:.5s">
+        <div class="ntab-bar" role="tablist"><button class="on" data-n="ev">Evidence</button><button data-n="why">Why it matters</button><button data-n="lim">Limitation</button></div>
+        <div class="ntab on" data-n="ev"><ul>
+          <li>Peak <span class="num" data-s="mys_peak"></span> in <span class="num" data-s="mys_peak_year"></span>; lowest <span class="num" data-s="mys_low"></span> in <span class="num" data-s="mys_low_years"></span>.</li>
+          <li>Year to year the score rose <span class="num" data-s="mys_yoy_up"></span> times, fell <span class="num" data-s="mys_yoy_down"></span> times and stayed flat <span class="num" data-s="mys_yoy_flat"></span> times.</li>
+          <li>2025 90% confidence interval: <span class="num" data-s="mys_ci_low"></span>–<span class="num" data-s="mys_ci_high"></span>. Its lower end is barely above the 2012 score of 49.</li>
+          <li>Global rank <span class="num" data-s="mys_rank_2012"></span> in 2012 and <span class="num" data-s="mys_rank_2025"></span> in 2025.</li></ul></div>
+        <div class="ntab" data-n="why"><p>Malaysia has stayed just above the halfway mark for 14 years. Each gain has been partly reversed within a few years (2014 → 2017, 2019 → 2022).</p></div>
+        <div class="ntab" data-n="lim"><p>The CPI measures <i>perceived</i> public-sector corruption by experts and business people, not actual cases. TI does not list Malaysia's change as statistically significant.</p></div>
+      </div>
+    </div>
+    <div class="cpanel a" style="--d:.3s" data-ui>
+      <div class="cv" data-tab="Trend">
+        <header><h3>Malaysia rose only 3 points in 14 years, peaking in 2019</h3><p class="howto"><span>How to read</span>The <b class="k-red">gold</b> line is Malaysia's score each year: <b>higher = cleaner</b>. The white dashed line is the ASEAN average and the dotted line the world average. The shaded gold band is the margin of error.</p></header>
+        <div class="plot" data-chart="q1_trend" role="img" aria-label="Line chart of Malaysia CPI score 2012 to 2025 compared with ASEAN and global averages"></div>
+        <footer><span>Click a legend item to hide or show a line</span><span>Source: TI CPI 2025</span></footer>
+      </div>
+      <div class="cv" data-tab="Year-on-year">
+        <header><h3>Up, down, up again: no two years of steady gains</h3><p class="howto"><span>How to read</span>Each bar shows how much the score moved from the year before. <b class='k-cy'>Teal bar up</b> = improved, <b class='k-vi'>violet bar down</b> = got worse.</p></header>
+        <div class="plot" data-chart="q1_yoy" role="img" aria-label="Bar chart of Malaysia's year-on-year CPI change"></div>
+        <footer><div class="legend-inline"><span><i style="background:#169c92"></i>Rise</span><span><i style="background:#a47ff2"></i>Fall</span><span><i style="background:#80697a"></i>No change</span></div><span>Source: TI CPI 2025</span></footer>
+      </div>
+      <div class="cv" data-tab="Global rank">
+        <header><h3>Global rank is back at 54, exactly where it started</h3><p class="howto"><span>How to read</span>Malaysia's position among all countries in the world (1st = cleanest). <b>Higher on the chart = better place.</b></p></header>
+        <div class="plot" data-chart="q1_rank" role="img" aria-label="Malaysia global CPI rank 2012 to 2025"></div>
+        <footer><span>Rank depends on how many countries are scored, so the score is the better measure of change.</span><span>Source: TI CPI 2025</span></footer>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<!-- ============================== 03 Q2 ============================== -->
+<section class="page q" id="q2" data-mode="q2" data-title="Versus ASEAN">
+  <div class="page-in"><div class="q-grid">
+    <div class="q-left" data-ui>
+      <span class="qno a" style="--d:.05s">Question two</span>
+      <h2 class="a" style="--d:.18s">How does Malaysia's CPI score compare with other ASEAN countries?</h2>
+      <p class="answer a" style="--d:.3s">Malaysia is <b>3rd best of <span data-s="asean_n_2025"></span></b> and above the ASEAN average. But it is <b>far behind</b> Singapore (<span data-s="sgp_2025"></span>) and Brunei (<span data-s="brn_2025"></span>), and the countries below it are catching up.</p>
+      <div class="qstats a" style="--d:.4s">
+        <div><b data-s="asean_avg_2025"></b><span>ASEAN average</span></div>
+        <div><b>−<span data-s="gap_to_sgp"></span></b><span>gap to Singapore</span></div>
+        <div><b>+<span data-s="lead_over_tls"></span></b><span>lead over 4th</span></div>
+      </div>
+      <div class="ntabs a" style="--d:.5s">
+        <div class="ntab-bar" role="tablist"><button class="on" data-n="ev">Evidence</button><button data-n="why">Why it matters</button><button data-n="lim">Limitation</button></div>
+        <div class="ntab on" data-n="ev"><ul>
+          <li>2025: Malaysia <span class="num" data-s="mys_2025"></span> vs ASEAN <span class="num" data-s="asean_avg_2025"></span>, global <span class="num" data-s="global_avg_2025"></span>, Asia-Pacific <span class="num" data-s="ap_avg_2025"></span>.</li>
+          <li>Lead over the ASEAN average: <span class="num" data-s="gap_asean_2012"></span> in 2012, a high of <span class="num" data-s="gap_asean_max"></span> in <span class="num" data-s="gap_asean_max_year"></span>, <span class="num" data-s="mys_gap_asean_2025"></span> in 2025.</li>
+          <li>Lead over 4th-placed Timor-Leste is only <span class="num" data-s="lead_over_tls"></span> points.</li>
+          <li>Lowest in ASEAN: <span data-s="bottom_asean"></span> (<span class="num" data-s="bottom_asean_score"></span>).</li></ul></div>
+        <div class="ntab" data-n="why"><p>Being above the average does not mean Malaysia is pulling ahead. Its lead is no bigger than in 2012, it is still far behind the two cleanest members, and Timor-Leste and Vietnam are closing in from below.</p></div>
+        <div class="ntab" data-n="lim"><p>Brunei has no score in <span data-s="brunei_missing_years"></span> (too few sources), so the ASEAN average uses 10 countries in those years. Timor-Leste became the 11th member only in October 2025.</p></div>
+      </div>
+    </div>
+    <div class="cpanel a" style="--d:.3s" data-ui>
+      <div class="cv" data-tab="2025 ranking">
+        <header><h3>2025: Malaysia ranks 3rd in ASEAN, above every average line</h3><p class="howto"><span>How to read</span>One bar per country: <b>longer bar = cleaner</b>. Malaysia is the <b class="k-red">gold</b> bar. The dashed vertical lines are averages to compare against.</p></header>
+        <div class="plot" data-chart="q2_rank" role="img" aria-label="Ranked bar chart of ASEAN CPI 2025 scores"></div>
+        <footer><div class="legend-inline"><span><i style="background:#c98d16"></i>Malaysia</span><span><i style="background:#80697a"></i>Other ASEAN</span></div><span>Source: TI CPI 2025</span></footer>
+      </div>
+      <div class="cv" data-tab="Positions">
+        <header><h3>Always 2nd or 3rd, but 2nd only in years Brunei was not scored</h3><p class="howto"><span>How to read</span>Each line follows one country's place in ASEAN, year by year. <b>Top = 1st = cleanest.</b> The <b class="k-red">gold</b> line is Malaysia; pick another country in the dropdown to see it in <b class='k-cy'>teal</b>.</p></header>
+        <div class="plot" data-chart="q2_bump" role="img" aria-label="Bump chart of ASEAN positions over time"></div>
+        <footer><div class="legend-inline"><span><i class="line" style="background:#c98d16"></i>Malaysia</span><span><i class="line" style="background:#169c92"></i>Selected</span><span><i class="line" style="background:#80697a"></i>Others</span></div><span>Ties broken by name. Gaps = no score</span></footer>
+      </div>
+      <div class="cv" data-tab="Compare paths">
+        <header><h3>Pick a neighbour and compare its path with Malaysia's</h3><p class="howto"><span>How to read</span>Each line is one country's score over time (<b>higher = cleaner</b>). The <b class="k-red">gold</b> line is Malaysia, <b class='k-cy'>teal</b> is the country you pick in the dropdown, grey is everyone else.</p></header>
+        <div class="plot" data-chart="q2_trends" role="img" aria-label="Line chart of all ASEAN CPI scores with selectable comparison country"></div>
+        <footer><div class="legend-inline"><span><i class="line" style="background:#c98d16"></i>Malaysia</span><span><i class="line" style="background:#169c92"></i>Selected</span><span><i class="line" style="background:#80697a"></i>Others</span></div><span>Gaps = no score published</span></footer>
+      </div>
+      <div class="cv" data-tab="Lead over average">
+        <header><h3>Malaysia's lead over the ASEAN average is no bigger than in 2012</h3><p class="howto"><span>How to read</span>Each bar shows how many points Malaysia is <b>above the ASEAN average</b> that year. Taller bar = bigger lead.</p></header>
+        <div class="plot" data-chart="q2_gap" role="img" aria-label="Bar chart of Malaysia's lead over the ASEAN average"></div>
+        <footer><span>The average uses only countries with a score that year</span><span>Source: TI CPI 2025</span></footer>
+      </div>
+      <div class="cv" data-tab="Heatmap">
+        <header><h3>The full picture: every country, every year</h3><p class="howto"><span>How to read</span>A coloured table: each box is one country in one year and the number is its score. <b>Lighter box = cleaner.</b></p></header>
+        <div class="scroll-x"><div class="plot" data-chart="q2_heatmap" role="img" aria-label="Heatmap of ASEAN CPI scores by year"></div></div>
+        <footer><span>“–” = no score published (Brunei)</span><span>Source: TI CPI 2025</span></footer>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<!-- ============================== 04 Q3 ============================== -->
+<section class="page q" id="q3" data-mode="q3" data-title="Data sources">
+  <div class="page-in"><div class="q-grid">
+    <div class="q-left" data-ui>
+      <span class="qno a" style="--d:.05s">Question three</span>
+      <h2 class="a" style="--d:.18s">Which CPI data sources give Malaysia the lowest and highest scores?</h2>
+      <p class="answer a" style="--d:.3s">Malaysia's score is an average of several surveys. The harshest, <b><span data-s="src_low_name"></span></b>, gave only <b><span data-s="src_low"></span></b>. The kindest, the <b><span data-s="src_high_name"></span></b>, gave <b><span data-s="src_high"></span></b>.</p>
+      <div class="qstats a" style="--d:.4s">
+        <div><b data-s="mys_sources_2025"></b><span>sources in 2025</span></div>
+        <div><b data-s="src_below_cpi"></b><span>score below 52</span></div>
+        <div><b data-s="src_spread"></b><span>point spread</span></div>
+      </div>
+      <div class="ntabs a" style="--d:.5s">
+        <div class="ntab-bar" role="tablist"><button class="on" data-n="ev">Evidence</button><button data-n="why">Why it matters</button><button data-n="lim">Limitation</button></div>
+        <div class="ntab on" data-n="ev"><ul>
+          <li>Malaysia's 2025 score of <span class="num" data-s="mys_2025"></span> averages <span class="num" data-s="mys_sources_2025"></span> sources; <span class="num" data-s="src_below_cpi"></span> of them, including PERC, WJP, IMD and EIU, score it lower.</li>
+          <li>PERC scored Malaysia below its CPI in <span class="num" data-s="perc_below_cpi_years"></span> of <span data-s="perc_years"></span> years, and has been the lowest or second-lowest source every year since 2020.</li>
+          <li>The gap between the harshest and kindest source has ranged from <span class="num" data-s="spread_min"></span> to <span class="num" data-s="spread_max"></span> points.</li></ul></div>
+        <div class="ntab" data-n="why"><p>The single score hides a wide disagreement. Sources that survey business executives in Asia (PERC) and assess the rule of law (WJP) see Malaysia much less favourably than the WEF executive survey does.</p></div>
+        <div class="ntab" data-n="lim"><p>The sources use different methods, respondents and time windows. TI rescales them to 0–100, so differences reflect both perception and method.</p></div>
+      </div>
+    </div>
+    <div class="cpanel a" style="--d:.3s" data-ui>
+      <div class="cv" data-tab="2025 sources">
+        <header><h3>In 2025, nine sources score Malaysia from 40 to 64</h3><p class="howto"><span>How to read</span>Malaysia's score is the <b>average of 9 surveys</b>. Each dot is one survey's score; the <b class="k-red">gold</b> line is the final average. <b class='k-vi'>Violet dots</b> (left) are harsher, <b class='k-cy'>teal dots</b> (right) are kinder.</p></header>
+        <div class="plot" data-chart="q3_sources" role="img" aria-label="Dot plot of Malaysia's 2025 CPI source scores"></div>
+        <footer><div class="legend-inline"><span><i class="dot" style="background:#a47ff2"></i>Below CPI (harsher)</span><span><i class="dot" style="background:#169c92"></i>Above CPI (kinder)</span><span><i class="line" style="background:#c98d16"></i>Composite CPI</span></div><span>Source: TI CPI 2025</span></footer>
+      </div>
+      <div class="cv" data-tab="Disagreement">
+        <header><h3>Every year, the sources disagree by more than 17 points</h3><p class="howto"><span>How to read</span>For each year, the grey box runs from the harshest survey (▼) to the kindest (▲). <b>Taller box = the surveys disagree more.</b> The <b class="k-red">gold</b> line is Malaysia's final score.</p></header>
+        <div class="plot" data-chart="q3_spread" role="img" aria-label="Range of Malaysia's source scores by year"></div>
+        <footer><span>Hover a triangle to see which source was lowest or highest</span><span>Source: TI CPI 2025</span></footer>
+      </div>
+      <div class="cv" data-tab="Over time">
+        <header><h3>PERC scored Malaysia below its CPI in 12 of 14 years</h3><p class="howto"><span>How to read</span>Each row is one survey, each column a year, and the number is that survey's score. <b class='k-vi'>Violet</b> = harsher than Malaysia's final score, <b class='k-cy'>teal</b> = kinder.</p></header>
+        <div class="scroll-x"><div class="plot" data-chart="q3_heatmap" role="img" aria-label="Heatmap of Malaysia's source scores over time"></div></div>
+        <footer><span>Blank = source did not assess Malaysia that year</span><span>Source: TI CPI 2025</span></footer>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<!-- ============================== 05 Q4 ============================== -->
+<section class="page q" id="q4" data-mode="q4" data-title="Movers">
+  <div class="page-in"><div class="q-grid">
+    <div class="q-left" data-ui>
+      <span class="qno a" style="--d:.05s">Question four</span>
+      <h2 class="a" style="--d:.18s">Which ASEAN countries showed the biggest improvement or decline since 2012?</h2>
+      <p class="answer a" style="--d:.3s">Most improved: <b><span data-s="best_country"></span></b> (+<span data-s="best_change"></span>), then Timor-Leste and Vietnam. Biggest drop since 2012: <b><span data-s="worst_country"></span></b> (<span data-s="worst_change"></span>). <b>Myanmar</b> fell furthest from its best year (<span data-s="mmr_peak"></span> → <span data-s="mmr_2025"></span>).</p>
+      <div class="qstats a" style="--d:.4s">
+        <div><b class="c-up">+<span data-s="best_change"></span></b><span data-s="best_country"></span></div>
+        <div><b class="c-down"><span data-s="worst_change"></span></b><span data-s="worst_country"></span></div>
+        <div><b>5</b><span>significant changes</span></div>
+      </div>
+      <div class="ntabs a" style="--d:.5s">
+        <div class="ntab-bar" role="tablist"><button class="on" data-n="ev">Evidence</button><button data-n="why">Why it matters</button><button data-n="lim">Limitation</button></div>
+        <div class="ntab on" data-n="ev"><ul>
+          <li>TI marks 5 ASEAN changes as <b>statistically significant</b>: Laos, Timor-Leste and Vietnam improved; Myanmar and Thailand declined.</li>
+          <li>Malaysia's +<span data-s="mys_change"></span> sits mid-table and is not significant.</li>
+          <li>Over 5 years (since 2021), Malaysia's +4 ties with Laos as ASEAN's biggest gain. Try “5 years”.</li>
+          <li><span class="num" data-s="n_at_peak"></span> countries are at their best-ever score in 2025.</li></ul></div>
+        <div class="ntab" data-n="why"><p>Countries that started far below Malaysia are closing the gap: Vietnam rose from 31 to 41 and Timor-Leste from 33 to 44, while Malaysia stayed almost flat.</p></div>
+        <div class="ntab" data-n="lim"><p>Comparing two years hides what happens in between (see Myanmar). Brunei's +8 is uncertain with 6 years missing, and small changes can be within the margin of error.</p></div>
+      </div>
+    </div>
+    <div class="cpanel a" style="--d:.3s" data-ui>
+      <div class="cv" data-tab="Since 2012">
+        <header><h3>Laos, Timor-Leste and Vietnam made the biggest gains since 2012</h3><p class="howto"><span>How to read</span><b>Bar to the right = improved</b> since 2012, <b>bar to the left = got worse</b>. Malaysia is <b class="k-red">gold</b>. Striped bars are changes big enough for TI to count them as real.</p></header>
+        <div class="plot" data-chart="q4_change" role="img" aria-label="Diverging bar chart of CPI change 2012 to 2025 for ASEAN"></div>
+        <footer><div class="legend-inline"><span><i style="background:#169c92"></i>Improved</span><span><i style="background:#a47ff2"></i>Declined</span><span><i style="background:#c98d16"></i>Malaysia</span></div><span>Source: TI CPI 2025</span></footer>
+      </div>
+      <div class="cv" data-tab="Time window">
+        <header><h3>The time window changes the story</h3><p class="howto"><span>How to read</span>Each line runs from a country's starting score (○) to its 2025 score (●). <b>Use the buttons to change the starting year.</b> The number is the points gained or lost.</p></header>
+        <div class="plot" data-chart="q4_dumbbell" role="img" aria-label="Dumbbell chart of CPI score change with selectable baseline year"></div>
+        <footer><span>Countries without a start-year score are left out (Brunei: 2021, 2024)</span><span>Source: TI CPI 2025</span></footer>
+      </div>
+      <div class="cv" data-tab="From the peak">
+        <header><h3>Myanmar is 14 points below its own best</h3><p class="howto"><span>How to read</span>○ = the country's best score since 2012, ● = its 2025 score. <b>A long line = it has fallen far from its best.</b></p></header>
+        <div class="plot" data-chart="q4_peak" role="img" aria-label="Dumbbell chart of best score versus 2025 score"></div>
+        <footer><span>“at peak” = the 2025 score is the country's best</span><span>Source: TI CPI 2025</span></footer>
+      </div>
+      <div class="cv" data-tab="Significant">
+        <header><h3>Changes that are statistically significant, according to TI</h3><p class="howto"><span>How to read</span>These are the only changes Transparency International says are <b>big enough to be real</b>, not just measurement noise.</p></header>
+        <div class="sig" id="sig"></div>
+        <footer><span>Source: TI CPI 2025, “Significant Changes since 2012” sheet</span></footer>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<!-- ============================== 06 FINDINGS ============================== -->
+<section class="page findings" id="findings" data-mode="end" data-title="Findings">
+  <div class="page-in">
+    <div class="intro" data-ui>
+      <h2 class="a" style="--d:.18s">What the evidence says, and what it does not.</h2>
+      <p class="a" style="--d:.28s"><b>The problem:</b> is corruption in Malaysia's public sector seen as getting better, and how does Malaysia compare with its ASEAN neighbours? Four findings, using only the CPI data.</p>
+    </div>
+    <div class="story" data-ui>
+      <div class="finding a" style="--d:.35s"><div class="stat">+<span data-s="mys_change"></span><small>pts since 2012</small></div><h3>Malaysia has stood still</h3><p>A +3 net change over 14 years, a narrow 47–53 range and no statistically significant change.</p></div>
+      <div class="finding a" style="--d:.45s"><div class="stat"><span data-s="mys_asean_rank_2025"></span><small>of 11 in ASEAN</small></div><h3>Upper tier, far behind the leaders</h3><p>3rd in ASEAN and above every average, but 32 points behind Singapore.</p></div>
+      <div class="finding a" style="--d:.55s"><div class="stat"><span data-s="src_spread"></span><small>point spread</small></div><h3>The sources disagree a lot</h3><p>PERC (40) and WEF (63.6) see Malaysia very differently; 5 of 9 sources score it below its CPI.</p></div>
+      <div class="finding a" style="--d:.65s"><div class="stat">+<span data-s="best_change"></span><small><span data-s="best_country"></span>, top improver</small></div><h3>Neighbours are catching up</h3><p>Laos, Timor-Leste and Vietnam improved significantly; Myanmar and Thailand declined significantly.</p></div>
+    </div>
+    <p class="caveat a" style="--d:.75s" data-ui><b>Observed, not causal.</b> This dashboard describes changes in <i>perception</i> scores. It does not test what caused them (policies, scandals or reforms) and makes no forecasts.</p>
+  </div>
+</section>
+
+<!-- ============================== 07 RECOMMENDATIONS ============================== -->
+<section class="page recs-page" id="recs" data-mode="end" data-title="Recommendations">
+  <div class="page-in">
+    <div class="intro" data-ui>
+      <h2 class="a" style="--d:.18s">Four ways to read and use the CPI better.</h2>
+    </div>
+    <div class="recs" data-ui>
+      <div class="rec a" style="--d:.3s"><div class="i">R1</div><div><h3>Track progress against Malaysia's own range, not one year</h3><p>Yearly scores move within the confidence interval, so report progress with multi-year trends and TI's significance tests, not single-year jumps.</p><span class="basis">Based on Q1 (range 47–53, CI 49.9–54.1)</span></div></div>
+      <div class="rec a" style="--d:.4s"><div class="i">R2</div><div><h3>Focus on the areas the harshest sources measure</h3><p>PERC (business perceptions in Asia) and WJP (rule of law) sit consistently below the composite. Their indicators show where perceptions are weakest.</p><span class="basis">Based on Q3 (PERC below CPI in 12 of 14 years)</span></div></div>
+      <div class="rec a" style="--d:.5s"><div class="i">R3</div><div><h3>Benchmark against improving neighbours, not just the average</h3><p>Vietnam and Timor-Leste are closing in. Comparing with them and with Singapore says more than comparing with the ASEAN average.</p><span class="basis">Based on Q2, Q4 (lead over 4th place only 8 points)</span></div></div>
+      <div class="rec a" style="--d:.6s"><div class="i">R4</div><div><h3>Look at the whole trend, not only the start and end</h3><p>Myanmar's +1 since 2012 hides a 14-point fall since 2017. Any assessment should show the full yearly path.</p><span class="basis">Based on Q4 (time window, from the peak)</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 08 DATA & METHOD ============================== -->
+<section class="page method-page" id="data" data-mode="end" data-title="Data &amp; method">
+  <div class="page-in">
+    <div class="m-grid" data-ui>
+      <div class="m-left">
+        <h2 class="a" style="--d:.18s">Where the numbers come from.</h2>
+        <p class="a" style="--d:.26s">All charts and every number in the text are produced by one Python script (<code>build_dashboard.py</code>) from Transparency International's public results file.</p>
+        <div class="m-tabs a" style="--d:.34s" role="tablist" id="m-tabs"></div>
+      </div>
+      <div class="m-panel a" style="--d:.3s">
+        <div class="mt" data-tab="Source &amp; coverage">
+          <h3>Data source</h3>
+          <ul><li><b>Transparency International</b>, Corruption Perceptions Index 2025 results workbook <code>CPI2025_Results.xlsx</code> (published 10 Feb 2026). Public and free to use with attribution.</li></ul>
+          <h3>Coverage &amp; unit</h3>
+          <ul><li><b>Unit of observation:</b> country × year.</li>
+            <li><b>Countries:</b> 11 ASEAN members (Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, Philippines, Singapore, Thailand, Vietnam, Timor-Leste).</li>
+            <li><b>Years:</b> 2012–2025 (14 editions): <span class="num" data-s="rows_panel"></span> country-years, <span class="num" data-s="rows_scored"></span> with a score.</li>
+            <li><b><span class="num" data-s="rows_sources"></span></b> source-level scores.</li></ul>
+          <h3>Key variables</h3>
+          <ul><li><b>CPI score</b> (0–100), <b>rank</b>, <b>standard error</b>, <b>90% CI</b>, <b>number of sources</b>.</li>
+            <li><b>13 source scores</b> (EIU, PERC, WEF, WJP, V-Dem, …) rescaled to 0–100.</li>
+            <li>TI's <b>statistically significant changes</b> list.</li></ul>
+        </div>
+        <div class="mt" data-tab="Preparation">
+          <h3>Preparation steps</h3>
+          <ol>
+            <li>Read the workbook with the <b>calamine</b> engine, because the file uses "Strict Open XML", which pandas/openpyxl cannot open.</li>
+            <li>Used the <i>CPI Historical</i> sheet (long format) and kept 2012–2025, since 2012 is the first year of TI's current, comparable method.</li>
+            <li>Filtered to ASEAN by <b>ISO3 code</b> rather than by name, to avoid differences such as "Brunei Darussalam".</li>
+            <li>Built a complete 11 × 14 country-year grid so missing years show as gaps, not zeros or filled-in values.</li>
+            <li><b>Derived measures:</b> ASEAN average and rank per year, gap to the ASEAN average, change since 2012, year-on-year change, global average, countries scored, each source's difference from the CPI, and each country's best score.</li>
+            <li>Reshaped the 13 source columns into long format.</li>
+            <li><b>Checked</b> that the 2025 source scores match between the <i>CPI Historical</i> and <i>CPI2025</i> sheets (the script stops if they do not).</li>
+          </ol>
+        </div>
+        <div class="mt" data-tab="Quality issues">
+          <h3>Data-quality issues &amp; fixes</h3>
+          <ul>
+            <li><b>Brunei</b> has no score in <span data-s="brunei_missing_years"></span>. Left as gaps; averages use only countries with a score.</li>
+            <li>Two sheets are titled "2024" in the TI file though they contain 2025 data; the year columns were checked.</li>
+            <li>The "Significant Changes" sheet has extra unlabelled columns, which were dropped.</li>
+            <li>The number of countries scored changes each year (176 → 182), so ranks are always shown with their totals.</li>
+          </ul>
+        </div>
+        <div class="mt" data-tab="Data dictionary">
+          <h3>Data dictionary</h3>
+          <div class="dict-wrap"><table class="dict" id="dict"><thead><tr><th>Variable</th><th>Type</th><th>Description</th><th>File</th></tr></thead><tbody></tbody></table></div>
+          <div class="dl">
+            <a class="btn" href="data/processed/asean_cpi_2012_2025.csv" download>↓ asean_cpi_2012_2025.csv</a>
+            <a class="btn" href="data/processed/asean_cpi_sources_long.csv" download>↓ asean_cpi_sources_long.csv</a>
+            <a class="btn" href="data/processed/data_dictionary.csv" download>↓ data_dictionary.csv</a>
+          </div>
+        </div>
+        <div class="mt" data-tab="Limitations">
+          <h3>Limitations</h3>
+          <ul><li>The CPI measures <b>perceptions</b> by experts and business people, not actual corruption.</li>
+            <li>Scores are rounded to whole numbers, so changes of 1–2 points are usually not meaningful.</li>
+            <li>The sources used for each country can change from year to year.</li>
+            <li>The data show associations only. They do not show causes.</li></ul>
+        </div>
+        <div class="mt" data-tab="Design choices">
+          <h3>Design choices</h3>
+          <ul><li><b>Gold = Malaysia</b> on every chart and in the 3D scene, after songket, the Malay cloth woven with gold thread. Other countries are muted, so the focus country is always easy to find. Teal / violet show improvement / decline (and kinder / harsher sources).</li>
+            <li>The palette was checked with a colour-vision-deficiency validator (all pairs) and for contrast on the wine background.</li>
+            <li>One chart per page view: each question is a page, and its charts sit behind tabs to keep the screen calm.</li>
+            <li>Each chart has one y-axis only; rank and gaps get their own charts.</li>
+            <li>Interactions: hover, comparison dropdowns, country selector, time-window buttons, and draggable 3D ribbons built from the real scores.</li>
+            <li>The moving songket cloth behind the pages is decoration only. The 3D chart has its own page, with country names, scores, years and a 0–100 scale, so it can be read like the other charts.</li>
+            <li>Flags sit next to country names so countries can be recognised at a glance.</li></ul>
+        </div>
+        <div class="mt" data-tab="Reproduce">
+          <h3>Reproduce</h3>
+<pre class="code"><span class="c"># 1. install</span>
+pip install pandas plotly python-calamine
+<span class="c"># 2. rebuild data + charts</span>
+python build_dashboard.py
+<span class="c"># 3. open the dashboard</span>
+start index.html</pre>
+          <p class="small">Charts built in Python (Plotly) · 3D scene built with three.js · flags from flagcdn.com.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script src="assets/vendor/three.min.js"></script>
+<script src="assets/vendor/plotly.min.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/scene.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

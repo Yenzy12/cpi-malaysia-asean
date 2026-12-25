@@ -1,0 +1,22 @@
+variable,data_type,file,description
+country,string,asean_cpi_2012_2025.csv,"Country name (short form, e.g. 'Brunei', 'Laos')."
+iso3,string,both,ISO 3166-1 alpha-3 country code; join key.
+year,integer,both,"CPI edition year (2012-2025). 2012 is the first year of the current, comparable methodology."
+ti_region,string,asean_cpi_2012_2025.csv,TI region code. All ASEAN states are 'AP' (Asia Pacific).
+asean_member_since,integer,asean_cpi_2012_2025.csv,Year of ASEAN accession (Timor-Leste = 2025).
+cpi_score,integer (0-100),both,"Corruption Perceptions Index score: 0 = highly corrupt, 100 = very clean. Empty when TI had < 3 sources."
+score_available,boolean,asean_cpi_2012_2025.csv,False where TI did not publish a score (Brunei in some years).
+global_rank,integer,asean_cpi_2012_2025.csv,Rank among all scored countries that year (1 = cleanest). Depends on how many countries are scored.
+n_countries,integer,asean_cpi_2012_2025.csv,Number of countries scored globally that year (derived).
+standard_error,float,asean_cpi_2012_2025.csv,Standard error of the CPI score (spread of the underlying sources).
+n_sources,integer,asean_cpi_2012_2025.csv,Number of independent data sources used for the score (min. 3).
+lower_ci / upper_ci,float,asean_cpi_2012_2025.csv,Lower / upper bound of TI's 90% confidence interval for the score.
+asean_avg,float,asean_cpi_2012_2025.csv,Derived: mean CPI score of ASEAN countries with a score that year.
+asean_rank,integer,asean_cpi_2012_2025.csv,Derived: rank within ASEAN that year (1 = cleanest; ties share the rank).
+asean_n,integer,asean_cpi_2012_2025.csv,Derived: number of ASEAN countries with a score that year.
+gap_to_asean_avg,float,asean_cpi_2012_2025.csv,Derived: cpi_score - asean_avg (points).
+global_avg,float,asean_cpi_2012_2025.csv,Derived: mean CPI score of all scored countries that year.
+change_since_2012,integer,asean_cpi_2012_2025.csv,Derived: cpi_score - 2012 score (points).
+source / source_short,string,asean_cpi_sources_long.csv,Name of the underlying data source (full / abbreviated).
+source_score,float (0-100),asean_cpi_sources_long.csv,"The source's assessment, rescaled by TI to the 0-100 CPI scale."
+deviation_from_cpi,float,asean_cpi_sources_long.csv,Derived: source_score - cpi_score. Negative = this source is harsher than the composite.
